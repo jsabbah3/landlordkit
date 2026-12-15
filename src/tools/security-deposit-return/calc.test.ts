@@ -31,13 +31,13 @@ describe("computeDepositReturn", () => {
     expect(r.deadlineDays).toBe(30);
   });
 
-  it("uses the alternate deadline when deductions apply (CO 60)", () => {
+  it("uses the alternate deadline when deductions apply (FL 30)", () => {
     const r = computeDepositReturn({
       deposit: 1000,
       deductions: [{ description: "Repairs", amount: 100 }],
-      rule: DEPOSIT_RETURN.CO,
+      rule: DEPOSIT_RETURN.FL,
     });
-    expect(r.deadlineDays).toBe(60);
+    expect(r.deadlineDays).toBe(30);
   });
 
   it("computes the deadline date from the move-out date (CA 21 days)", () => {

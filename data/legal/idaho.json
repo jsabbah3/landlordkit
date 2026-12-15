@@ -20,12 +20,13 @@
       "sources": []
     },
     "returnDeadlineIfDeductingDays": {
-      "value": 30,
-      "statute": "Idaho Code § 6-321",
+      "value": null,
+      "statute": null,
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": null,
+      "confidence": "unverified",
+      "sources": [],
+      "notes": "Not yet researched — needs 2-source verification."
     },
     "itemizationRequired": {
       "value": true,

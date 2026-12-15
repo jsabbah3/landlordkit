@@ -153,12 +153,13 @@
         "sources": []
       },
       "returnDeadlineIfDeductingDays": {
-        "value": 30,
-        "statute": "Alaska Stat. § 34.03.070",
+        "value": null,
+        "statute": null,
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "medium",
-        "sources": []
+        "lastVerified": null,
+        "confidence": "unverified",
+        "sources": [],
+        "notes": "Not yet researched — needs 2-source verification."
       },
       "itemizationRequired": {
         "value": true,
@@ -695,12 +696,13 @@
         "sources": []
       },
       "returnDeadlineIfDeductingDays": {
-        "value": 60,
-        "statute": "Colo. Rev. Stat. § 38-12-103",
+        "value": null,
+        "statute": null,
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "medium",
-        "sources": []
+        "lastVerified": null,
+        "confidence": "unverified",
+        "sources": [],
+        "notes": "Not yet researched — needs 2-source verification."
       },
       "itemizationRequired": {
         "value": true,
@@ -1641,12 +1643,13 @@
         "sources": []
       },
       "returnDeadlineIfDeductingDays": {
-        "value": 30,
-        "statute": "Idaho Code § 6-321",
+        "value": null,
+        "statute": null,
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "low",
-        "sources": []
+        "lastVerified": null,
+        "confidence": "unverified",
+        "sources": [],
+        "notes": "Not yet researched — needs 2-source verification."
       },
       "itemizationRequired": {
         "value": true,
@@ -5540,28 +5543,33 @@
         "notes": "Not yet researched — needs 2-source verification."
       },
       "returnDeadlineDays": {
-        "value": 14,
+        "value": 21,
         "statute": "S.D. Codified Laws § 43-32-24",
-        "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "medium",
-        "sources": []
+        "statuteUrl": "https://sdlegislature.gov/Statutes/43-32-24",
+        "lastVerified": "2026-12-15",
+        "confidence": "high",
+        "sources": [
+          "https://sdlegislature.gov/Statutes/43-32-24"
+        ]
       },
       "returnDeadlineIfDeductingDays": {
-        "value": 45,
-        "statute": "S.D. Codified Laws § 43-32-24",
+        "value": null,
+        "statute": null,
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "medium",
-        "sources": []
+        "lastVerified": null,
+        "confidence": "unverified",
+        "sources": [],
+        "notes": "Not yet researched — needs 2-source verification."
       },
       "itemizationRequired": {
         "value": true,
         "statute": "S.D. Codified Laws § 43-32-24",
-        "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "medium",
-        "sources": []
+        "statuteUrl": "https://sdlegislature.gov/Statutes/43-32-24",
+        "lastVerified": "2026-12-15",
+        "confidence": "high",
+        "sources": [
+          "https://sdlegislature.gov/Statutes/43-32-24"
+        ]
       },
       "interestRequired": {
         "value": null,
@@ -5658,7 +5666,7 @@
       "sources": [],
       "notes": "Not yet researched — needs 2-source verification."
     },
-    "lastVerified": "2026-07-02"
+    "lastVerified": "2026-12-15"
   },
   "TN": {
     "state": "TN",
@@ -6501,12 +6509,13 @@
         "sources": []
       },
       "returnDeadlineIfDeductingDays": {
-        "value": 45,
-        "statute": "W. Va. Code § 37-6A-2",
+        "value": null,
+        "statute": null,
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "low",
-        "sources": []
+        "lastVerified": null,
+        "confidence": "unverified",
+        "sources": [],
+        "notes": "Not yet researched — needs 2-source verification."
       },
       "itemizationRequired": {
         "value": true,
