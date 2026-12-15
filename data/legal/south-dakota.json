@@ -73,9 +73,10 @@
       "value": 30,
       "statute": "S.D. Codified Laws § 43-32-13",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "Give written notice at least 30 days before the month ends; the tenant may terminate within 15 days of receiving it."
     },
     "terminationDays": {
       "value": 30,

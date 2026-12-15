@@ -71,9 +71,10 @@
       "value": 30,
       "statute": "N.M. Stat. § 47-8-15",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "New Mexico requires at least 30 days' written notice of a rent increase."
     },
     "terminationDays": {
       "value": null,

@@ -66,11 +66,12 @@
     },
     "rentIncreaseDays": {
       "value": 30,
-      "statute": "Mont. Code § 70-24-311",
+      "statute": "Mont. Code § 70-26-109",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default."
     },
     "terminationDays": {
       "value": 30,

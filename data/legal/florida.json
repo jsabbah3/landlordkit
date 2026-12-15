@@ -74,10 +74,10 @@
       "value": 30,
       "statute": "Fla. Stat. § 83.57",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": [],
-      "notes": "Florida has no statute setting a specific rent-increase notice period for month-to-month tenancies beyond the 15-day termination rule; 30 days is common practice. Some counties have added notice rules."
+      "notes": "Florida has no separate rent-increase statute. Since 2023, ending a month-to-month tenancy takes 30 days' notice before the end of the monthly period, so give at least that."
     },
     "terminationDays": {
       "value": 30,

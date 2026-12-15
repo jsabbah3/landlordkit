@@ -69,9 +69,10 @@
       "value": 30,
       "statute": "Neb. Rev. Stat. § 76-1437",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "Give written notice at least 30 days before the rent date the increase takes effect."
     },
     "terminationDays": {
       "value": null,

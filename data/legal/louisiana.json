@@ -69,9 +69,10 @@
       "value": 30,
       "statute": "La. Civ. Code art. 2728",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "The statutory minimum for a month-to-month tenancy is 10 days; LandlordKit uses 30 days as a safe default."
     },
     "terminationDays": {
       "value": null,

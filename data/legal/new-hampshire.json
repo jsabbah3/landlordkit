@@ -71,9 +71,10 @@
       "value": 30,
       "statute": "N.H. Rev. Stat. § 540:2",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "New Hampshire requires written notice of the amount and effective date at least 30 days before the increase."
     },
     "terminationDays": {
       "value": null,

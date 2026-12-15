@@ -69,9 +69,10 @@
       "value": 30,
       "statute": "Ky. Rev. Stat. § 383.695",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "The 30-day rule applies where the city or county has adopted the Uniform Residential Landlord and Tenant Act; elsewhere, give reasonable written notice (30 days is standard)."
     },
     "terminationDays": {
       "value": null,

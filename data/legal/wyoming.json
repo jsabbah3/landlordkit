@@ -66,11 +66,12 @@
     },
     "rentIncreaseDays": {
       "value": 30,
-      "statute": "Wyo. Stat. § 1-21-1203",
+      "statute": "No specific Wyoming statute (common law: one full rental period)",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "Wyoming has no rent-increase notice statute; give at least one full rental period (30 days for month-to-month)."
     },
     "terminationDays": {
       "value": null,

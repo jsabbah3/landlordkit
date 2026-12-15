@@ -52,10 +52,30 @@ const std = (
 });
 
 export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
-  AL: std("Ala. Code § 35-9A-441", "low"),
-  AK: std("Alaska Stat. § 34.03.290", "low"),
-  AZ: std("Ariz. Rev. Stat. § 33-1375", "medium"),
-  AR: std("Ark. Code § 18-17-704", "low"),
+  AL: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "Ala. Code § 35-9A-441", lastVerified: "2026-12-15", confidence: "medium" },
+  },
+  AK: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "Alaska Stat. § 34.03.290", lastVerified: "2026-12-15", confidence: "medium" },
+  },
+  AZ: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "Ariz. Rev. Stat. § 33-1375", lastVerified: "2026-12-15", confidence: "medium" },
+  },
+  AR: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "Ark. Code § 18-17-704", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   CA: {
     baseNoticeDays: 30,
     tiers: [
@@ -107,10 +127,12 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
     notes: "For notices given on or after Jan 1, 2024, DC requires the increase to take effect on a rent date more than 60 days after notice.",
     cite: { statute: "D.C. Code § 42-3509.04", statuteUrl: "https://code.dccouncil.gov/us/dc/council/code/sections/42-3509.04", lastVerified: "2026-12-15", confidence: "high" },
   },
-  FL: std("Fla. Stat. § 83.57", "medium", {
-    notes:
-      "Florida has no statute setting a specific rent-increase notice period for month-to-month tenancies beyond the 15-day termination rule; 30 days is common practice. Some counties have added notice rules.",
-  }),
+  FL: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "Florida has no separate rent-increase statute. Since 2023, ending a month-to-month tenancy takes 30 days' notice before the end of the monthly period, so give at least that.",
+    cite: { statute: "Fla. Stat. § 83.57", lastVerified: "2026-12-15", confidence: "high" },
+  },
   GA: {
     baseNoticeDays: 60,
     rentControl: "none",
@@ -129,15 +151,35 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
     rentControl: "local",
     controlNote: "Statewide rent control is preempted. Chicago's Fair Notice Ordinance requires 60 days' notice for tenants of 6 months to 3 years and 120 days for tenants of more than 3 years.",
   }),
-  IN: std("Ind. Code § 32-31-5-4", "low"),
+  IN: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "Indiana requires at least 30 days' written notice before changing the rent, unless the rental agreement says otherwise.",
+    cite: { statute: "Ind. Code § 32-31-5-4", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   IA: {
     baseNoticeDays: 30,
     rentControl: "none",
     cite: { statute: "Iowa Code § 562A.13", lastVerified: "2026-12-15", confidence: "high" },
   },
-  KS: std("Kan. Stat. § 58-2570", "low"),
-  KY: std("Ky. Rev. Stat. § 383.695", "low"),
-  LA: std("La. Civ. Code art. 2728", "low"),
+  KS: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "Kan. Stat. § 58-2570", lastVerified: "2026-12-15", confidence: "medium" },
+  },
+  KY: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "The 30-day rule applies where the city or county has adopted the Uniform Residential Landlord and Tenant Act; elsewhere, give reasonable written notice (30 days is standard).",
+    cite: { statute: "Ky. Rev. Stat. § 383.695", lastVerified: "2026-12-15", confidence: "medium" },
+  },
+  LA: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "The statutory minimum for a month-to-month tenancy is 10 days; LandlordKit uses 30 days as a safe default.",
+    cite: { statute: "La. Civ. Code art. 2728", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   ME: {
     baseNoticeDays: 45,
     tiers: [
@@ -157,26 +199,61 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
   MA: std("Mass. Gen. Laws ch. 186, § 12", "medium", {
     notes: "Notice must be at least 30 days or one full rental period, whichever is longer.",
   }),
-  MI: std("Mich. Comp. Laws § 554.134", "low"),
+  MI: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "Mich. Comp. Laws § 554.134", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   MN: std("Minn. Stat. § 504B.147", "medium", {
     notes: "Minnesota generally requires one full rental period plus a day, and never less than the notice the lease requires of the tenant. Give notice before the start of the rental period preceding the increase.",
   }),
-  MS: std("Miss. Code § 89-8-19", "low"),
-  MO: std("Mo. Rev. Stat. § 441.060", "low"),
-  MT: std("Mont. Code § 70-24-311", "low"),
-  NE: std("Neb. Rev. Stat. § 76-1437", "low"),
+  MS: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "Miss. Code § 89-8-19", lastVerified: "2026-12-15", confidence: "medium" },
+  },
+  MO: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "Mo. Rev. Stat. § 441.060", lastVerified: "2026-12-15", confidence: "medium" },
+  },
+  MT: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default.",
+    cite: { statute: "Mont. Code § 70-26-109", lastVerified: "2026-12-15", confidence: "medium" },
+  },
+  NE: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "Give written notice at least 30 days before the rent date the increase takes effect.",
+    cite: { statute: "Neb. Rev. Stat. § 76-1437", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   NV: {
     baseNoticeDays: 60,
     rentControl: "none",
     notes: "Nevada requires 60 days' written notice (30 days for periodic tenancies shorter than one month).",
     cite: { statute: "Nev. Rev. Stat. § 118A.300", lastVerified: "2026-12-15", confidence: "high" },
   },
-  NH: std("N.H. Rev. Stat. § 540:2", "low"),
+  NH: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "New Hampshire requires written notice of the amount and effective date at least 30 days before the increase.",
+    cite: { statute: "N.H. Rev. Stat. § 540:2", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   NJ: std("N.J. Stat. § 2A:18-61.1", "medium", {
     rentControl: "local",
     controlNote: "Over 100 NJ municipalities have local rent control with their own caps and notice rules.",
   }),
-  NM: std("N.M. Stat. § 47-8-15", "low"),
+  NM: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "New Mexico requires at least 30 days' written notice of a rent increase.",
+    cite: { statute: "N.M. Stat. § 47-8-15", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   NY: {
     baseNoticeDays: 30,
     tiers: [
@@ -207,10 +284,21 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
   ND: {
     baseNoticeDays: 30,
     rentControl: "none",
-    cite: { statute: "N.D. Cent. Code § 47-16-15", lastVerified: V, confidence: "low" },
+    notes: "Notice must come at least 30 days before the month ends; the tenant may then end the lease with 25 days' notice.",
+    cite: { statute: "N.D. Cent. Code § 47-16-07", lastVerified: "2026-12-15", confidence: "medium" },
   },
-  OH: std("Ohio Rev. Code § 5321.17", "low"),
-  OK: std("Okla. Stat. tit. 41 § 111", "low"),
+  OH: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "Ohio Rev. Code § 5321.17", lastVerified: "2026-12-15", confidence: "medium" },
+  },
+  OK: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "Okla. Stat. tit. 41 § 111", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   OR: {
     baseNoticeDays: 90,
     rentControl: "statewide",
@@ -223,13 +311,33 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
       confidence: "medium",
     },
   },
-  PA: std("68 Pa. Stat. § 250.501", "low"),
+  PA: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default.",
+    cite: { statute: "68 Pa. Stat. § 250.501", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   RI: std("R.I. Gen. Laws § 34-18-16.1", "medium", {
     notes: "Rhode Island requires 30 days, or 60 days if the tenant is 62 or older.",
   }),
-  SC: std("S.C. Code § 27-40-770", "low"),
-  SD: std("S.D. Codified Laws § 43-32-13", "low"),
-  TN: std("Tenn. Code § 66-28-512", "low"),
+  SC: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "S.C. Code § 27-40-770", lastVerified: "2026-12-15", confidence: "medium" },
+  },
+  SD: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "Give written notice at least 30 days before the month ends; the tenant may terminate within 15 days of receiving it.",
+    cite: { statute: "S.D. Codified Laws § 43-32-13", lastVerified: "2026-12-15", confidence: "medium" },
+  },
+  TN: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "Applies in counties covered by the Uniform Residential Landlord and Tenant Act; elsewhere the lease controls. 30 days is the practical floor.",
+    cite: { statute: "Tenn. Code § 66-28-512", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   TX: std("No specific Texas statute (governed by the lease/rental period)", "medium", {
     notes:
       "Texas has no statute mandating advance notice of a rent increase; for month-to-month, give notice at least one rental period (commonly 30 days) ahead, or as the lease requires.",
@@ -259,11 +367,21 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
       confidence: "high",
     },
   },
-  WV: std("W. Va. Code § 37-6-5", "low"),
+  WV: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice.",
+    cite: { statute: "W. Va. Code § 37-6-5", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   WI: std("Wis. Stat. § 704.19", "medium", {
     notes: "The statutory minimum for a month-to-month tenancy is 28 days; LandlordKit uses 30 days as a safe default.",
   }),
-  WY: std("Wyo. Stat. § 1-21-1203", "low"),
+  WY: {
+    baseNoticeDays: 30,
+    rentControl: "none",
+    notes: "Wyoming has no rent-increase notice statute; give at least one full rental period (30 days for month-to-month).",
+    cite: { statute: "No specific Wyoming statute (common law: one full rental period)", lastVerified: "2026-12-15", confidence: "medium" },
+  },
 };
 
 export const getRentIncreaseRule = (code: string): RentIncreaseRule | undefined =>

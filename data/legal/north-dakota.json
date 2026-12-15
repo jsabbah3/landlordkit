@@ -69,11 +69,12 @@
     },
     "rentIncreaseDays": {
       "value": 30,
-      "statute": "N.D. Cent. Code § 47-16-15",
+      "statute": "N.D. Cent. Code § 47-16-07",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "Notice must come at least 30 days before the month ends; the tenant may then end the lease with 25 days' notice."
     },
     "terminationDays": {
       "value": null,

@@ -69,9 +69,10 @@
       "value": 30,
       "statute": "Tenn. Code § 66-28-512",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "Applies in counties covered by the Uniform Residential Landlord and Tenant Act; elsewhere the lease controls. 30 days is the practical floor."
     },
     "terminationDays": {
       "value": null,

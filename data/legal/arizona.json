@@ -71,9 +71,10 @@
       "value": 30,
       "statute": "Ariz. Rev. Stat. § 33-1375",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "medium",
-      "sources": []
+      "sources": [],
+      "notes": "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice."
     },
     "terminationDays": {
       "value": null,

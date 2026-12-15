@@ -69,9 +69,10 @@
       "value": 30,
       "statute": "Ala. Code § 35-9A-441",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "No statute sets a separate rent-increase notice period; 30 days matches the notice required to end a month-to-month tenancy and is the standard practice."
     },
     "terminationDays": {
       "value": null,
