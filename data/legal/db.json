@@ -822,7 +822,7 @@
         "notes": "Not yet researched — needs 2-source verification."
       },
       "returnDeadlineDays": {
-        "value": 30,
+        "value": 21,
         "statute": "Conn. Gen. Stat. § 47a-21",
         "statuteUrl": null,
         "lastVerified": "2026-06-01",
@@ -3514,7 +3514,7 @@
         "notes": "Not yet researched — needs 2-source verification."
       },
       "returnDeadlineDays": {
-        "value": 30,
+        "value": 10,
         "statute": "Mont. Code § 70-25-202",
         "statuteUrl": null,
         "lastVerified": "2026-06-01",
