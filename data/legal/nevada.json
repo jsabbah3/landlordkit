@@ -69,10 +69,10 @@
       "value": 60,
       "statute": "Nev. Rev. Stat. § 118A.300",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": [],
-      "notes": "Nevada requires 60 days for month-to-month and 45 days for periodic tenancies under 1 month — verify which applies."
+      "notes": "Nevada requires 60 days' written notice (30 days for periodic tenancies shorter than one month)."
     },
     "terminationDays": {
       "value": null,

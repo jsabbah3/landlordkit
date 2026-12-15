@@ -66,12 +66,13 @@
       "notes": "Not yet researched — needs 2-source verification."
     },
     "rentIncreaseDays": {
-      "value": 30,
+      "value": 60,
       "statute": "Ga. Code § 44-7-7",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "Georgia treats month-to-month as a tenancy at will, which a landlord must give 60 days' notice to end; most guidance applies the same 60 days to a rent increase."
     },
     "terminationDays": {
       "value": null,

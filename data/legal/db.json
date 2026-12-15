@@ -880,12 +880,13 @@
         "notes": "Not yet researched — needs 2-source verification."
       },
       "rentIncreaseDays": {
-        "value": 30,
-        "statute": "Conn. Gen. Stat. § 47a-23",
+        "value": 45,
+        "statute": "Conn. Gen. Stat. § 47a-4e",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "low",
-        "sources": []
+        "lastVerified": "2026-12-15",
+        "confidence": "medium",
+        "sources": [],
+        "notes": "Many Connecticut towns have fair rent commissions that can review increases."
       },
       "terminationDays": {
         "value": null,
@@ -1016,7 +1017,7 @@
         "value": 60,
         "statute": "25 Del. C. § 5107",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
+        "lastVerified": "2026-12-15",
         "confidence": "medium",
         "sources": []
       },
@@ -1148,13 +1149,15 @@
         "notes": "Not yet researched — needs 2-source verification."
       },
       "rentIncreaseDays": {
-        "value": 30,
+        "value": 60,
         "statute": "D.C. Code § 42-3509.04",
-        "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "low",
-        "sources": [],
-        "notes": "Much of DC's housing is rent-controlled; controlled units have separate annual adjustment limits and longer notice."
+        "statuteUrl": "https://code.dccouncil.gov/us/dc/council/code/sections/42-3509.04",
+        "lastVerified": "2026-12-15",
+        "confidence": "high",
+        "sources": [
+          "https://code.dccouncil.gov/us/dc/council/code/sections/42-3509.04"
+        ],
+        "notes": "Much of DC's housing is rent-controlled; controlled units have annual adjustment limits and require the RAD Form 8 notice."
       },
       "terminationDays": {
         "value": null,
@@ -1424,12 +1427,13 @@
         "notes": "Not yet researched — needs 2-source verification."
       },
       "rentIncreaseDays": {
-        "value": 30,
+        "value": 60,
         "statute": "Ga. Code § 44-7-7",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "low",
-        "sources": []
+        "lastVerified": "2026-12-15",
+        "confidence": "medium",
+        "sources": [],
+        "notes": "Georgia treats month-to-month as a tenancy at will, which a landlord must give 60 days' notice to end; most guidance applies the same 60 days to a rent increase."
       },
       "terminationDays": {
         "value": null,
@@ -1559,8 +1563,8 @@
         "value": 45,
         "statute": "Haw. Rev. Stat. § 521-21",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "low",
+        "lastVerified": "2026-12-15",
+        "confidence": "medium",
         "sources": []
       },
       "terminationDays": {
@@ -1693,8 +1697,9 @@
         "statute": "Idaho Code § 55-307",
         "statuteUrl": null,
         "lastVerified": "2026-06-01",
-        "confidence": "low",
-        "sources": []
+        "confidence": "medium",
+        "sources": [],
+        "notes": "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default."
       },
       "terminationDays": {
         "value": null,
@@ -1830,7 +1835,7 @@
         "lastVerified": "2026-06-01",
         "confidence": "low",
         "sources": [],
-        "notes": "Statewide rent control is preempted; Chicago has notice ordinances."
+        "notes": "Statewide rent control is preempted. Chicago's Fair Notice Ordinance requires 60 days' notice for tenants of 6 months to 3 years and 120 days for tenants of more than 3 years."
       },
       "terminationDays": {
         "value": 30,
@@ -2098,8 +2103,8 @@
         "value": 30,
         "statute": "Iowa Code § 562A.13",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "low",
+        "lastVerified": "2026-12-15",
+        "confidence": "high",
         "sources": []
       },
       "terminationDays": {
@@ -2627,8 +2632,8 @@
         "value": 45,
         "statute": "14 M.R.S. § 6015",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "medium",
+        "lastVerified": "2026-12-15",
+        "confidence": "high",
         "sources": [],
         "notes": "Portland and a few municipalities have local rent control."
       },
@@ -2760,13 +2765,15 @@
         "notes": "Not yet researched — needs 2-source verification."
       },
       "rentIncreaseDays": {
-        "value": 30,
-        "statute": "Md. Code, Real Prop. § 8-208",
-        "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "low",
-        "sources": [],
-        "notes": "Some Maryland counties (e.g. Montgomery, Prince George's) have rent stabilization."
+        "value": 90,
+        "statute": "Md. Code, Real Prop. § 8-209",
+        "statuteUrl": "https://mgaleg.maryland.gov/2026RS/Statute_Web/grp/8-209.pdf",
+        "lastVerified": "2026-12-15",
+        "confidence": "high",
+        "sources": [
+          "https://mgaleg.maryland.gov/2026RS/Statute_Web/grp/8-209.pdf"
+        ],
+        "notes": "Montgomery and Prince George's counties have rent stabilization with their own caps."
       },
       "terminationDays": {
         "value": null,
@@ -2903,7 +2910,8 @@
         "statuteUrl": null,
         "lastVerified": "2026-06-01",
         "confidence": "medium",
-        "sources": []
+        "sources": [],
+        "notes": "Notice must be at least 30 days or one full rental period, whichever is longer."
       },
       "terminationDays": {
         "value": null,
@@ -3171,11 +3179,12 @@
       },
       "rentIncreaseDays": {
         "value": 30,
-        "statute": "Minn. Stat. § 504B.135",
+        "statute": "Minn. Stat. § 504B.147",
         "statuteUrl": null,
         "lastVerified": "2026-06-01",
         "confidence": "medium",
-        "sources": []
+        "sources": [],
+        "notes": "Minnesota generally requires one full rental period plus a day, and never less than the notice the lease requires of the tenant. Give notice before the start of the rental period preceding the increase."
       },
       "terminationDays": {
         "value": null,
@@ -3840,10 +3849,10 @@
         "value": 60,
         "statute": "Nev. Rev. Stat. § 118A.300",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "medium",
+        "lastVerified": "2026-12-15",
+        "confidence": "high",
         "sources": [],
-        "notes": "Nevada requires 60 days for month-to-month and 45 days for periodic tenancies under 1 month — verify which applies."
+        "notes": "Nevada requires 60 days' written notice (30 days for periodic tenancies shorter than one month)."
       },
       "terminationDays": {
         "value": null,
@@ -4522,8 +4531,9 @@
         "statute": "N.C. Gen. Stat. § 42-14",
         "statuteUrl": null,
         "lastVerified": "2026-06-01",
-        "confidence": "low",
-        "sources": []
+        "confidence": "medium",
+        "sources": [],
+        "notes": "The statutory minimum for a month-to-month tenancy is 7 days; LandlordKit uses 30 days as a safe default."
       },
       "terminationDays": {
         "value": null,
@@ -6012,8 +6022,9 @@
         "statute": "Utah Code § 78B-6-802",
         "statuteUrl": null,
         "lastVerified": "2026-06-01",
-        "confidence": "low",
-        "sources": []
+        "confidence": "medium",
+        "sources": [],
+        "notes": "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default."
       },
       "terminationDays": {
         "value": null,
@@ -6143,10 +6154,10 @@
         "value": 60,
         "statute": "9 V.S.A. § 4455",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "medium",
+        "lastVerified": "2026-12-15",
+        "confidence": "high",
         "sources": [],
-        "notes": "Burlington has local provisions."
+        "notes": "Burlington requires 90 days' written notice."
       },
       "terminationDays": {
         "value": 60,
@@ -6283,7 +6294,8 @@
         "statuteUrl": null,
         "lastVerified": "2026-06-01",
         "confidence": "low",
-        "sources": []
+        "sources": [],
+        "notes": "For leases with a renewal or auto-renewal clause, landlords owning more than four units must give 60 days' written notice of a rent increase before the term ends (Va. Code § 55.1-1204)."
       },
       "terminationDays": {
         "value": 30,
@@ -6691,8 +6703,9 @@
         "statute": "Wis. Stat. § 704.19",
         "statuteUrl": null,
         "lastVerified": "2026-06-01",
-        "confidence": "low",
-        "sources": []
+        "confidence": "medium",
+        "sources": [],
+        "notes": "The statutory minimum for a month-to-month tenancy is 28 days; LandlordKit uses 30 days as a safe default."
       },
       "terminationDays": {
         "value": null,

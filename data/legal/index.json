@@ -45,9 +45,9 @@
     {
       "path": "notice.rentIncreaseDays",
       "label": "Rent increase notice",
-      "high": 4,
-      "medium": 12,
-      "low": 35,
+      "high": 10,
+      "medium": 16,
+      "low": 25,
       "unverified": 0
     },
     {

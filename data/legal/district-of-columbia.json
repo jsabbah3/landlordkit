@@ -68,13 +68,15 @@
       "notes": "Not yet researched — needs 2-source verification."
     },
     "rentIncreaseDays": {
-      "value": 30,
+      "value": 60,
       "statute": "D.C. Code § 42-3509.04",
-      "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": [],
-      "notes": "Much of DC's housing is rent-controlled; controlled units have separate annual adjustment limits and longer notice."
+      "statuteUrl": "https://code.dccouncil.gov/us/dc/council/code/sections/42-3509.04",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
+      "sources": [
+        "https://code.dccouncil.gov/us/dc/council/code/sections/42-3509.04"
+      ],
+      "notes": "Much of DC's housing is rent-controlled; controlled units have annual adjustment limits and require the RAD Form 8 notice."
     },
     "terminationDays": {
       "value": null,

@@ -70,8 +70,9 @@
       "statute": "Wis. Stat. § 704.19",
       "statuteUrl": null,
       "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "confidence": "medium",
+      "sources": [],
+      "notes": "The statutory minimum for a month-to-month tenancy is 28 days; LandlordKit uses 30 days as a safe default."
     },
     "terminationDays": {
       "value": null,

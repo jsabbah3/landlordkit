@@ -68,12 +68,13 @@
       "notes": "Not yet researched — needs 2-source verification."
     },
     "rentIncreaseDays": {
-      "value": 30,
-      "statute": "Conn. Gen. Stat. § 47a-23",
+      "value": 45,
+      "statute": "Conn. Gen. Stat. § 47a-4e",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": []
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
+      "sources": [],
+      "notes": "Many Connecticut towns have fair rent commissions that can review increases."
     },
     "terminationDays": {
       "value": null,

@@ -68,13 +68,15 @@
       "notes": "Not yet researched — needs 2-source verification."
     },
     "rentIncreaseDays": {
-      "value": 30,
-      "statute": "Md. Code, Real Prop. § 8-208",
-      "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
-      "sources": [],
-      "notes": "Some Maryland counties (e.g. Montgomery, Prince George's) have rent stabilization."
+      "value": 90,
+      "statute": "Md. Code, Real Prop. § 8-209",
+      "statuteUrl": "https://mgaleg.maryland.gov/2026RS/Statute_Web/grp/8-209.pdf",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
+      "sources": [
+        "https://mgaleg.maryland.gov/2026RS/Statute_Web/grp/8-209.pdf"
+      ],
+      "notes": "Montgomery and Prince George's counties have rent stabilization with their own caps."
     },
     "terminationDays": {
       "value": null,

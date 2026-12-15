@@ -69,10 +69,10 @@
       "value": 60,
       "statute": "9 V.S.A. § 4455",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": [],
-      "notes": "Burlington has local provisions."
+      "notes": "Burlington requires 90 days' written notice."
     },
     "terminationDays": {
       "value": 60,

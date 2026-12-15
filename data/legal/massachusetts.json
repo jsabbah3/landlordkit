@@ -75,7 +75,8 @@
       "statuteUrl": null,
       "lastVerified": "2026-06-01",
       "confidence": "medium",
-      "sources": []
+      "sources": [],
+      "notes": "Notice must be at least 30 days or one full rental period, whichever is longer."
     },
     "terminationDays": {
       "value": null,

@@ -88,56 +88,79 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
       confidence: "high",
     },
   },
-  CT: std("Conn. Gen. Stat. § 47a-23", "low"),
+  CT: {
+    baseNoticeDays: 45,
+    rentControl: "local",
+    controlNote: "Many Connecticut towns have fair rent commissions that can review increases.",
+    notes: "Since Oct 1, 2024, Connecticut requires at least 45 days' written notice of a rent increase (for tenancies of one month or less, notice equal to the rental period).",
+    cite: { statute: "Conn. Gen. Stat. § 47a-4e", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   DE: {
     baseNoticeDays: 60,
     rentControl: "none",
-    cite: { statute: "25 Del. C. § 5107", lastVerified: V, confidence: "medium" },
+    cite: { statute: "25 Del. C. § 5107", lastVerified: "2026-12-15", confidence: "medium" },
   },
   DC: {
-    baseNoticeDays: 30,
+    baseNoticeDays: 60,
     rentControl: "local",
-    controlNote:
-      "Much of DC's housing is rent-controlled; controlled units have separate annual adjustment limits and longer notice.",
-    cite: { statute: "D.C. Code § 42-3509.04", lastVerified: V, confidence: "low" },
+    controlNote: "Much of DC's housing is rent-controlled; controlled units have annual adjustment limits and require the RAD Form 8 notice.",
+    notes: "For notices given on or after Jan 1, 2024, DC requires the increase to take effect on a rent date more than 60 days after notice.",
+    cite: { statute: "D.C. Code § 42-3509.04", statuteUrl: "https://code.dccouncil.gov/us/dc/council/code/sections/42-3509.04", lastVerified: "2026-12-15", confidence: "high" },
   },
   FL: std("Fla. Stat. § 83.57", "medium", {
     notes:
       "Florida has no statute setting a specific rent-increase notice period for month-to-month tenancies beyond the 15-day termination rule; 30 days is common practice. Some counties have added notice rules.",
   }),
-  GA: std("Ga. Code § 44-7-7", "low"),
+  GA: {
+    baseNoticeDays: 60,
+    rentControl: "none",
+    notes: "Georgia treats month-to-month as a tenancy at will, which a landlord must give 60 days' notice to end; most guidance applies the same 60 days to a rent increase.",
+    cite: { statute: "Ga. Code § 44-7-7", lastVerified: "2026-12-15", confidence: "medium" },
+  },
   HI: {
     baseNoticeDays: 45,
     rentControl: "none",
-    cite: { statute: "Haw. Rev. Stat. § 521-21", lastVerified: V, confidence: "low" },
+    cite: { statute: "Haw. Rev. Stat. § 521-21", lastVerified: "2026-12-15", confidence: "medium" },
   },
-  ID: std("Idaho Code § 55-307", "low"),
+  ID: std("Idaho Code § 55-307", "medium", {
+    notes: "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default.",
+  }),
   IL: std("765 ILCS 705", "low", {
     rentControl: "local",
-    controlNote: "Statewide rent control is preempted; Chicago has notice ordinances.",
+    controlNote: "Statewide rent control is preempted. Chicago's Fair Notice Ordinance requires 60 days' notice for tenants of 6 months to 3 years and 120 days for tenants of more than 3 years.",
   }),
   IN: std("Ind. Code § 32-31-5-4", "low"),
   IA: {
     baseNoticeDays: 30,
     rentControl: "none",
-    cite: { statute: "Iowa Code § 562A.13", lastVerified: V, confidence: "low" },
+    cite: { statute: "Iowa Code § 562A.13", lastVerified: "2026-12-15", confidence: "high" },
   },
   KS: std("Kan. Stat. § 58-2570", "low"),
   KY: std("Ky. Rev. Stat. § 383.695", "low"),
   LA: std("La. Civ. Code art. 2728", "low"),
   ME: {
     baseNoticeDays: 45,
+    tiers: [
+      { whenIncreasePctAtLeast: 10, noticeDays: 75, note: "Increases of 10% or more (including several increases within 12 months that add up to 10%) need 75 days' notice." },
+    ],
     rentControl: "local",
     controlNote: "Portland and a few municipalities have local rent control.",
-    cite: { statute: "14 M.R.S. § 6015", lastVerified: V, confidence: "medium" },
+    cite: { statute: "14 M.R.S. § 6015", lastVerified: "2026-12-15", confidence: "high" },
   },
-  MD: std("Md. Code, Real Prop. § 8-208", "low", {
-    notes: "Some Maryland counties (e.g. Montgomery, Prince George's) have rent stabilization.",
+  MD: {
+    baseNoticeDays: 90,
     rentControl: "local",
+    controlNote: "Montgomery and Prince George's counties have rent stabilization with their own caps.",
+    notes: "Maryland requires at least 90 days' written notice of a rent increase for tenancies longer than one month (60 days for tenancies of one week to one month).",
+    cite: { statute: "Md. Code, Real Prop. § 8-209", statuteUrl: "https://mgaleg.maryland.gov/2026RS/Statute_Web/grp/8-209.pdf", lastVerified: "2026-12-15", confidence: "high" },
+  },
+  MA: std("Mass. Gen. Laws ch. 186, § 12", "medium", {
+    notes: "Notice must be at least 30 days or one full rental period, whichever is longer.",
   }),
-  MA: std("Mass. Gen. Laws ch. 186, § 12", "medium"),
   MI: std("Mich. Comp. Laws § 554.134", "low"),
-  MN: std("Minn. Stat. § 504B.135", "medium"),
+  MN: std("Minn. Stat. § 504B.147", "medium", {
+    notes: "Minnesota generally requires one full rental period plus a day, and never less than the notice the lease requires of the tenant. Give notice before the start of the rental period preceding the increase.",
+  }),
   MS: std("Miss. Code § 89-8-19", "low"),
   MO: std("Mo. Rev. Stat. § 441.060", "low"),
   MT: std("Mont. Code § 70-24-311", "low"),
@@ -145,8 +168,8 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
   NV: {
     baseNoticeDays: 60,
     rentControl: "none",
-    notes: "Nevada requires 60 days for month-to-month and 45 days for periodic tenancies under 1 month — verify which applies.",
-    cite: { statute: "Nev. Rev. Stat. § 118A.300", lastVerified: V, confidence: "medium" },
+    notes: "Nevada requires 60 days' written notice (30 days for periodic tenancies shorter than one month).",
+    cite: { statute: "Nev. Rev. Stat. § 118A.300", lastVerified: "2026-12-15", confidence: "high" },
   },
   NH: std("N.H. Rev. Stat. § 540:2", "low"),
   NJ: std("N.J. Stat. § 2A:18-61.1", "medium", {
@@ -178,7 +201,9 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
       confidence: "high",
     },
   },
-  NC: std("N.C. Gen. Stat. § 42-14", "low"),
+  NC: std("N.C. Gen. Stat. § 42-14", "medium", {
+    notes: "The statutory minimum for a month-to-month tenancy is 7 days; LandlordKit uses 30 days as a safe default.",
+  }),
   ND: {
     baseNoticeDays: 30,
     rentControl: "none",
@@ -209,14 +234,19 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
     notes:
       "Texas has no statute mandating advance notice of a rent increase; for month-to-month, give notice at least one rental period (commonly 30 days) ahead, or as the lease requires.",
   }),
-  UT: std("Utah Code § 78B-6-802", "low"),
+  UT: std("Utah Code § 78B-6-802", "medium", {
+    notes: "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default.",
+  }),
   VT: {
     baseNoticeDays: 60,
     rentControl: "local",
-    controlNote: "Burlington has local provisions.",
-    cite: { statute: "9 V.S.A. § 4455", lastVerified: V, confidence: "medium" },
+    controlNote: "Burlington requires 90 days' written notice.",
+    notes: "The increase takes effect on the first day of the rental period after 60 days' actual notice.",
+    cite: { statute: "9 V.S.A. § 4455", lastVerified: "2026-12-15", confidence: "high" },
   },
-  VA: std("Va. Code § 55.1-1253", "low"),
+  VA: std("Va. Code § 55.1-1253", "low", {
+    notes: "For leases with a renewal or auto-renewal clause, landlords owning more than four units must give 60 days' written notice of a rent increase before the term ends (Va. Code § 55.1-1204).",
+  }),
   WA: {
     baseNoticeDays: 90,
     rentControl: "statewide",
@@ -230,7 +260,9 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
     },
   },
   WV: std("W. Va. Code § 37-6-5", "low"),
-  WI: std("Wis. Stat. § 704.19", "low"),
+  WI: std("Wis. Stat. § 704.19", "medium", {
+    notes: "The statutory minimum for a month-to-month tenancy is 28 days; LandlordKit uses 30 days as a safe default.",
+  }),
   WY: std("Wyo. Stat. § 1-21-1203", "low"),
 };
 
