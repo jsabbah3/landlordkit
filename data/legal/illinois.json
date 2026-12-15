@@ -17,24 +17,24 @@
       "value": 45,
       "statute": "765 ILCS 710",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "returnDeadlineIfDeductingDays": {
       "value": 30,
       "statute": "765 ILCS 710",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "itemizationRequired": {
       "value": true,
       "statute": "765 ILCS 710",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "interestRequired": {
@@ -136,5 +136,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-12-15"
 }

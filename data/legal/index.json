@@ -13,17 +13,17 @@
     {
       "path": "securityDeposit.returnDeadlineDays",
       "label": "Deposit return deadline",
-      "high": 4,
-      "medium": 32,
-      "low": 15,
+      "high": 23,
+      "medium": 27,
+      "low": 1,
       "unverified": 0
     },
     {
       "path": "securityDeposit.itemizationRequired",
       "label": "Deposit itemization",
-      "high": 4,
-      "medium": 32,
-      "low": 15,
+      "high": 23,
+      "medium": 27,
+      "low": 1,
       "unverified": 0
     },
     {

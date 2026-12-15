@@ -15,24 +15,24 @@
       "value": 10,
       "statute": "Mont. Code § 70-25-202",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "returnDeadlineIfDeductingDays": {
       "value": 30,
       "statute": "Mont. Code § 70-25-202",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "itemizationRequired": {
       "value": true,
       "statute": "Mont. Code § 70-25-202",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "interestRequired": {
@@ -130,5 +130,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-12-15"
 }

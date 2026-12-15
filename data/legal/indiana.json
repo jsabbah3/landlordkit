@@ -15,7 +15,7 @@
       "value": 45,
       "statute": "Ind. Code § 32-31-3-12",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "medium",
       "sources": []
     },
@@ -32,7 +32,7 @@
       "value": true,
       "statute": "Ind. Code § 32-31-3-12",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "medium",
       "sources": []
     },
@@ -128,5 +128,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-06-01"
+  "lastVerified": "2026-12-15"
 }

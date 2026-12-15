@@ -15,24 +15,24 @@
       "value": 30,
       "statute": "Wyo. Stat. § 1-21-1208",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
       "sources": []
     },
     "returnDeadlineIfDeductingDays": {
       "value": 60,
       "statute": "Wyo. Stat. § 1-21-1208",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
       "sources": []
     },
     "itemizationRequired": {
       "value": true,
       "statute": "Wyo. Stat. § 1-21-1208",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
       "sources": []
     },
     "interestRequired": {
@@ -127,5 +127,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-06-01"
+  "lastVerified": "2026-12-15"
 }

@@ -15,8 +15,8 @@
       "value": 14,
       "statute": "Neb. Rev. Stat. § 76-1416",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "returnDeadlineIfDeductingDays": {
@@ -32,8 +32,8 @@
       "value": true,
       "statute": "Neb. Rev. Stat. § 76-1416",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "interestRequired": {
@@ -128,5 +128,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-06-01"
+  "lastVerified": "2026-12-15"
 }

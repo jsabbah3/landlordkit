@@ -15,8 +15,8 @@
       "value": 20,
       "statute": "R.I. Gen. Laws § 34-18-19",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "returnDeadlineIfDeductingDays": {
@@ -32,8 +32,8 @@
       "value": true,
       "statute": "R.I. Gen. Laws § 34-18-19",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "interestRequired": {
@@ -132,5 +132,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-12-15"
 }

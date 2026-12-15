@@ -17,7 +17,7 @@
       "value": 30,
       "statute": "68 Pa. Stat. § 250.512",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "medium",
       "sources": []
     },
@@ -34,7 +34,7 @@
       "value": true,
       "statute": "68 Pa. Stat. § 250.512",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "medium",
       "sources": []
     },
@@ -132,5 +132,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-06-12"
+  "lastVerified": "2026-12-15"
 }

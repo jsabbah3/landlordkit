@@ -17,7 +17,7 @@
       "value": 30,
       "statute": "Tex. Prop. Code § 92.103",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "medium",
       "sources": []
     },
@@ -34,7 +34,7 @@
       "value": true,
       "statute": "Tex. Prop. Code § 92.103",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "medium",
       "sources": []
     },
@@ -135,5 +135,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-12-15"
 }

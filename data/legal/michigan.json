@@ -17,8 +17,8 @@
       "value": 30,
       "statute": "Mich. Comp. Laws § 554.609",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "returnDeadlineIfDeductingDays": {
@@ -34,8 +34,8 @@
       "value": true,
       "statute": "Mich. Comp. Laws § 554.609",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "medium",
+      "lastVerified": "2026-12-15",
+      "confidence": "high",
       "sources": []
     },
     "interestRequired": {
@@ -133,5 +133,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-12-15"
 }

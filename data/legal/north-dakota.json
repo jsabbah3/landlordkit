@@ -15,8 +15,8 @@
       "value": 30,
       "statute": "N.D. Cent. Code § 47-16-07.1",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
       "sources": []
     },
     "returnDeadlineIfDeductingDays": {
@@ -32,8 +32,8 @@
       "value": true,
       "statute": "N.D. Cent. Code § 47-16-07.1",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
       "sources": []
     },
     "interestRequired": {
@@ -130,5 +130,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-06-12"
+  "lastVerified": "2026-12-15"
 }

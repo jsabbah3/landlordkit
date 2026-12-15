@@ -13,10 +13,10 @@
     },
     "returnDeadlineDays": {
       "value": 45,
-      "statute": "D.C. Mun. Regs. tit. 14 § 309",
+      "statute": "D.C. Code § 42-3502.17; 14 DCMR § 309",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
       "sources": []
     },
     "returnDeadlineIfDeductingDays": {
@@ -30,10 +30,10 @@
     },
     "itemizationRequired": {
       "value": true,
-      "statute": "D.C. Mun. Regs. tit. 14 § 309",
+      "statute": "D.C. Code § 42-3502.17; 14 DCMR § 309",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
       "sources": []
     },
     "interestRequired": {
@@ -132,5 +132,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-12-15"
 }

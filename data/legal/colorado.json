@@ -15,7 +15,7 @@
       "value": 30,
       "statute": "Colo. Rev. Stat. § 38-12-103",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "medium",
       "sources": []
     },
@@ -32,7 +32,7 @@
       "value": true,
       "statute": "Colo. Rev. Stat. § 38-12-103",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "medium",
       "sources": []
     },
@@ -132,5 +132,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-12-15"
 }

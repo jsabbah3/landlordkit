@@ -15,7 +15,7 @@
       "value": 30,
       "statute": "Ky. Rev. Stat. § 383.580",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "low",
       "sources": []
     },
@@ -32,7 +32,7 @@
       "value": true,
       "statute": "Ky. Rev. Stat. § 383.580",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "low",
       "sources": []
     },
@@ -128,5 +128,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-06-01"
+  "lastVerified": "2026-12-15"
 }
