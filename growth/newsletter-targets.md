@@ -55,3 +55,6 @@ the last ~60 days (several of these were found via search, not confirmed active)
 | 2026-12-15 | Everything House Hacking (Substack reply) | First-time landlord tools | Drafted, no address; check active |
 | 2026-12-15 | Proverbs and Profits (beehiiv reply) | First-time landlord tools | Drafted, no address |
 | 2026-12-15 | Financial Freedom Newsletter (beehiiv reply) | Small multifamily tools | Drafted, no address |
+| 2026-12-15 | The Lazy Landlord — Erin Spradlin (erin@erinspradlin.com) | Statute-cited tools + free Pro offer | Drafted; last issue Jun 2026 |
+| 2026-12-15 | Income Care Unit / Everything House Hacking | — | Addresses added (support@ inboxes) |
+| — | Skipped: The Successful Rental (dead since 2021), Bad Tenant (tenant-activist, hostile audience), Making Multifamily Money (no issue since Aug 2025), Proverbs & Profits (off-audience), Paths to Financial Freedom (paused) | — | — |
