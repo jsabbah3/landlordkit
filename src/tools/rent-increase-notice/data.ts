@@ -303,12 +303,12 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
     baseNoticeDays: 90,
     rentControl: "statewide",
     controlNote:
-      "Oregon caps annual increases (SB 608) at 7% + CPI, capped at 10%. No increase is allowed during the first year of a tenancy; buildings under 15 years old are exempt.",
+      "Oregon caps annual increases at 7% + CPI, never more than 10%: 9.5% for 2026 and 10% for 2027 (published by DAS). Only one increase per 12 months, none during the first year of a tenancy, and buildings under 15 years old are exempt from the cap (but not the 90-day notice).",
     cite: {
-      statute: "Or. Rev. Stat. §§ 90.323 / 90.600",
-      statuteUrl: "https://oregon.public.law/statutes/ors_90.600",
-      lastVerified: V,
-      confidence: "medium",
+      statute: "Or. Rev. Stat. §§ 90.323 / 90.324",
+      statuteUrl: "https://www.oregon.gov/das/OEA/Pages/rent-stabilization.aspx",
+      lastVerified: "2026-12-15",
+      confidence: "high",
     },
   },
   PA: {
