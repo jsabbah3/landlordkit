@@ -48,3 +48,10 @@ the last ~60 days (several of these were found via search, not confirmed active)
 ## Send log
 | Date | Newsletter | Asset pitched | Status |
 |---|---|---|---|
+| 2026-12-15 | Mr. Landlord (editor@mrlandlord.com) | Statute-cited tools + free Pro offer | Drafted |
+| 2026-12-15 | Coach Carson (contact form) | Same | Drafted, no address |
+| 2026-12-15 | Tenant Newsletter (Substack reply) | DIY-landlord docs | Drafted, no address |
+| 2026-12-15 | Income Care Unit (Substack reply) | Cash flow / interest / tax checklist | Drafted, no address |
+| 2026-12-15 | Everything House Hacking (Substack reply) | First-time landlord tools | Drafted, no address; check active |
+| 2026-12-15 | Proverbs and Profits (beehiiv reply) | First-time landlord tools | Drafted, no address |
+| 2026-12-15 | Financial Freedom Newsletter (beehiiv reply) | Small multifamily tools | Drafted, no address |
