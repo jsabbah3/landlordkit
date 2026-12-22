@@ -49,6 +49,6 @@ Every legal figure must come from `src/tools/<topic>/data.ts` (or the generated 
 - **Other:** `growth/forum-answer-bank.md`, `growth/email-sequences.md`, `growth/haro-playbook.md`, `gtm/articles/` (data studies), `gtm/product-hunt.md`.
 
 ## Process
-- Muse posts to X and Reddit directly. Newsletter pitches stay in Jake's Gmail drafts; Jake sends those.
+- Muse posts to X (brand account). Reddit and forum answers are drafts in `gtm/community-queue.md` for Jake to post (see `gtm/community-playbook.md`). Newsletter pitches stay in Jake's Gmail drafts; Jake sends those.
 - Tone: plain and specific, numbers over adjectives, always cite the statute.
 - A recurring task re-checks all legal data every June 1 and December 1 and pushes fixes. Before reusing a figure from an older draft, check `data.ts`.
