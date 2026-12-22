@@ -88,6 +88,13 @@ export const GUIDES: Guide[] = [
           "Return deadlines typically run 14 to 60 days after move-out, and most states require an itemized list of any deductions. Send the return and itemization by a method you can prove, and keep copies of move-in and move-out condition reports.",
         ],
       },
+      {
+        h2: "All 50 states + DC at a glance",
+        paragraphs: [
+          "Deposit limit, return deadline, and whether interest is owed, for every state. Each row comes from the same statute-cited data the tools use, so it never drifts from the calculators. Tap a state for its full rules, a deadline calculator, and an itemized statement PDF. Not legal advice; check the statute and verified date on each state page.",
+        ],
+        table: "deposit-overview",
+      },
     ],
   },
   {

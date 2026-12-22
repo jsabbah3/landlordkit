@@ -69,7 +69,7 @@
       "value": 30,
       "statute": "Utah Code § 78B-6-802",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "medium",
       "sources": [],
       "notes": "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default."

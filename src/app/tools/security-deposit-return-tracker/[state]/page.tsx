@@ -16,8 +16,7 @@ import { buildSummary, buildFaqs, buildExtraFaqs } from "@/tools/security-deposi
 import { computeDepositReturn } from "@/tools/security-deposit-return/calc";
 import { DEPOSIT_LIMIT } from "@/tools/security-deposit-limit/data";
 import { DEPOSIT_INTEREST } from "@/tools/security-deposit-interest/data";
-import { getLateFeeRule } from "@/tools/late-fee/data";
-import { getRentIncreaseRule } from "@/tools/rent-increase-notice/data";
+import { StateToolLinks } from "@/components/StateToolLinks";
 
 const BASE = "/tools/security-deposit-return-tracker";
 
@@ -66,12 +65,6 @@ export default async function Page({ params }: { params: Promise<{ state: string
   });
   const fmtDate = (d: Date | null) =>
     d ? d.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : "";
-  const siblings = [
-    getRentIncreaseRule(state.code) && { href: `/tools/rent-increase-notice-generator/${slug}`, label: `${state.name} rent increase notice` },
-    getLateFeeRule(state.code) && { href: `/tools/late-fee-calculator/${slug}`, label: `${state.name} late fee limits` },
-    interest && { href: `/tools/security-deposit-interest-calculator/${slug}`, label: `${state.name} deposit interest` },
-    { href: `/laws/${slug}`, label: `All ${state.name} landlord laws` },
-  ].filter(Boolean) as { href: string; label: string }[];
   const path = `${BASE}/${slug}`;
   const others = depositReturnStateCodes().filter((c) => c !== state.code).map((c) => getStateByCode(c)!);
 
@@ -129,13 +122,7 @@ export default async function Page({ params }: { params: Promise<{ state: string
         </div>
       </Section>
 
-      <Section title={`More ${state.name} landlord tools`}>
-        <div className="flex flex-wrap gap-2">
-          {siblings.map((s) => (
-            <Link key={s.href} href={s.href} className="rounded-full border border-line bg-white px-3 py-1.5 text-sm text-brand-700 hover:bg-brand-50">{s.label}</Link>
-          ))}
-        </div>
-      </Section>
+      <StateToolLinks code={state.code} slug={slug} name={state.name} exclude={BASE} />
 
       <Section title={`${state.name} deposit return FAQ`}>
         <FaqList faqs={faqs} />

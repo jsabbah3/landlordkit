@@ -37,7 +37,6 @@ export interface RentIncreaseRule {
   cite: LegalProvenance;
 }
 
-const V = "2026-06-01";
 
 // Helper to cut boilerplate for the many "30 days, standard" states.
 const std = (
@@ -47,7 +46,7 @@ const std = (
 ): RentIncreaseRule => ({
   baseNoticeDays: 30,
   rentControl: "none",
-  cite: { statute, lastVerified: V, confidence },
+  cite: { statute, lastVerified: "2026-12-15", confidence },
   ...extra,
 });
 
@@ -82,7 +81,7 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
       {
         whenIncreasePctAtLeast: 10,
         noticeDays: 90,
-        note: "Increases of more than 10% within 12 months require 90 days' notice.",
+        note: "Increases of more than 10% (counting all increases in the past 12 months) require 90 days' notice.",
       },
     ],
     rentControl: "statewide",
@@ -92,7 +91,7 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
       statute: "Cal. Civ. Code § 827",
       statuteUrl:
         "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=827.",
-      lastVerified: V,
+      lastVerified: "2026-12-22",
       confidence: "high",
     },
   },
@@ -147,7 +146,7 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
   ID: std("Idaho Code § 55-307", "medium", {
     notes: "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default.",
   }),
-  IL: std("765 ILCS 705", "low", {
+  IL: std("735 ILCS 5/9-207 (month-to-month termination; no statewide rent-increase statute)", "medium", {
     rentControl: "local",
     controlNote: "Statewide rent control is preempted. Chicago's Fair Notice Ordinance requires 60 days' notice for tenants of 6 months to 3 years and 120 days for tenants of more than 3 years.",
   }),
@@ -244,10 +243,13 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
     notes: "New Hampshire requires written notice of the amount and effective date at least 30 days before the increase.",
     cite: { statute: "N.H. Rev. Stat. § 540:2", lastVerified: "2026-12-15", confidence: "medium" },
   },
-  NJ: std("N.J. Stat. § 2A:18-61.1", "medium", {
+  NJ: {
+    baseNoticeDays: 30,
     rentControl: "local",
     controlNote: "Over 100 NJ municipalities have local rent control with their own caps and notice rules.",
-  }),
+    notes: "New Jersey has no fixed rent-increase notice period: the landlord serves a notice to quit plus an offer of a new tenancy at the higher rent, effective no sooner than the end of a full rental period (one month for month-to-month). Increases must not be unconscionable under the Anti-Eviction Act.",
+    cite: { statute: "N.J. Stat. § 2A:18-61.1", lastVerified: "2026-12-22", confidence: "medium" },
+  },
   NM: {
     baseNoticeDays: 30,
     rentControl: "none",
@@ -268,13 +270,14 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
         note: "Tenants housed more than 2 years get 90 days' notice.",
       },
     ],
+    notes: "The 30/60/90-day tiers apply to increases of 5% or more; the 30 days shown is a safe minimum for smaller increases.",
     rentControl: "local",
     controlNote:
       "NYC and many localities have rent stabilization with separate increase limits set by Rent Guidelines Boards.",
     cite: {
       statute: "N.Y. Real Prop. Law § 226-c",
       statuteUrl: "https://www.nysenate.gov/legislation/laws/RPP/226-C",
-      lastVerified: V,
+      lastVerified: "2026-12-22",
       confidence: "high",
     },
   },
@@ -317,9 +320,17 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
     notes: "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default.",
     cite: { statute: "68 Pa. Stat. § 250.501", lastVerified: "2026-12-15", confidence: "medium" },
   },
-  RI: std("R.I. Gen. Laws § 34-18-16.1", "medium", {
-    notes: "Rhode Island requires 30 days, or 60 days if the tenant is 62 or older.",
-  }),
+  RI: {
+    baseNoticeDays: 60,
+    rentControl: "none",
+    notes: "Since June 2024, Rhode Island requires 60 days' written notice of any rent increase, and 120 days for month-to-month tenants over 62 (assisted and independent living facilities excluded).",
+    cite: {
+      statute: "R.I. Gen. Laws § 34-18-16.1",
+      statuteUrl: "https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/34-18-16.1.htm",
+      lastVerified: "2026-12-22",
+      confidence: "high",
+    },
+  },
   SC: {
     baseNoticeDays: 30,
     rentControl: "none",
@@ -352,7 +363,7 @@ export const RENT_INCREASE: Record<string, RentIncreaseRule> = {
     notes: "The increase takes effect on the first day of the rental period after 60 days' actual notice.",
     cite: { statute: "9 V.S.A. § 4455", lastVerified: "2026-12-15", confidence: "high" },
   },
-  VA: std("Va. Code § 55.1-1253", "low", {
+  VA: std("Va. Code § 55.1-1253", "medium", {
     notes: "For leases with a renewal or auto-renewal clause, landlords owning more than four units must give 60 days' written notice of a rent increase before the term ends (Va. Code § 55.1-1204).",
   }),
   WA: {

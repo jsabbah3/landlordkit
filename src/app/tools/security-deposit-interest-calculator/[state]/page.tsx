@@ -8,6 +8,7 @@ import { DepositInterestTool } from "@/components/tools/DepositInterestTool";
 import { FaqList } from "@/components/Faq";
 import { Callout } from "@/components/ui/Callout";
 import { StatuteCitation } from "@/components/StatuteCitation";
+import { StateToolLinks } from "@/components/StateToolLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { softwareAppLd, faqLd, breadcrumbLd } from "@/lib/seo";
 import { US_STATES, getStateBySlug, getStateByCode } from "@/lib/states";
@@ -173,6 +174,8 @@ export default async function Page({
           </div>
         </Section>
       )}
+
+      <StateToolLinks code={state.code} slug={slug} name={state.name} exclude={BASE} />
 
       <Section title={`${state.name} security deposit interest FAQ`}>
         <FaqList faqs={faqs} />

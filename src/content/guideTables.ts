@@ -9,6 +9,7 @@ import { DEPOSIT_INTEREST } from "@/tools/security-deposit-interest/data";
 import { LATE_FEE } from "@/tools/late-fee/data";
 import { RENT_INCREASE } from "@/tools/rent-increase-notice/data";
 import { DEPOSIT_RETURN } from "@/tools/security-deposit-return/data";
+import { DEPOSIT_LIMIT } from "@/tools/security-deposit-limit/data";
 
 const NAME = new Map(US_STATES.map((s) => [s.code, s.name]));
 const SLUG = new Map(US_STATES.map((s) => [s.code, s.slug]));
@@ -17,7 +18,8 @@ export type GuideTableId =
   | "deposit-interest"
   | "late-fee"
   | "rent-increase"
-  | "deposit-return";
+  | "deposit-return"
+  | "deposit-overview";
 
 export interface GuideTableRow {
   stateName: string;
@@ -86,11 +88,29 @@ function depositReturnTable(): GuideTable {
   return { headers: ["State", "Return deadline", "If deducting", "Statute"], toolSlug: "security-deposit-return-tracker", rows };
 }
 
+/** One row per state: limit + return deadline + interest, all from verified data. */
+function depositOverviewTable(): GuideTable {
+  const flag = (c: string) => (c === "low" ? " (unverified)" : "");
+  const rows: GuideTableRow[] = US_STATES.filter((s) => DEPOSIT_RETURN[s.code]).map((s) => {
+    const ret = DEPOSIT_RETURN[s.code];
+    const lim = DEPOSIT_LIMIT[s.code];
+    const limit = lim ? lim.summary.split(/(?<=\.)\s/)[0] + flag(lim.cite.confidence) : "Not yet verified";
+    const int = DEPOSIT_INTEREST[s.code];
+    return {
+      stateName: s.name,
+      stateSlug: s.slug,
+      cells: [limit, `${ret.deadlineDays} days${flag(ret.cite.confidence)}`, int && int.required !== "no" ? "Yes" : "No", ret.cite.statute],
+    };
+  });
+  return { headers: ["State", "Deposit limit", "Return deadline", "Interest?", "Return statute"], toolSlug: "security-deposit-return-tracker", rows };
+}
+
 const BUILDERS: Record<GuideTableId, () => GuideTable> = {
   "deposit-interest": depositInterestTable,
   "late-fee": lateFeeTable,
   "rent-increase": rentIncreaseTable,
   "deposit-return": depositReturnTable,
+  "deposit-overview": depositOverviewTable,
 };
 
 export const getGuideTable = (id: GuideTableId): GuideTable => BUILDERS[id]();

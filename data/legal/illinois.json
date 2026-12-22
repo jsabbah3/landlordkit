@@ -70,10 +70,10 @@
     },
     "rentIncreaseDays": {
       "value": 30,
-      "statute": "765 ILCS 705",
+      "statute": "735 ILCS 5/9-207 (month-to-month termination; no statewide rent-increase statute)",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
-      "confidence": "low",
+      "lastVerified": "2026-12-15",
+      "confidence": "medium",
       "sources": [],
       "notes": "Statewide rent control is preempted. Chicago's Fair Notice Ordinance requires 60 days' notice for tenants of 6 months to 3 years and 120 days for tenants of more than 3 years."
     },

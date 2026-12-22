@@ -613,7 +613,7 @@
         "value": 30,
         "statute": "Cal. Civ. Code § 827",
         "statuteUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=827.",
-        "lastVerified": "2026-06-01",
+        "lastVerified": "2026-12-22",
         "confidence": "high",
         "sources": [
           "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=827."
@@ -676,7 +676,7 @@
       "sources": [],
       "notes": "Not yet researched — needs 2-source verification."
     },
-    "lastVerified": "2026-12-15"
+    "lastVerified": "2026-12-22"
   },
   "CO": {
     "state": "CO",
@@ -1700,7 +1700,7 @@
         "value": 30,
         "statute": "Idaho Code § 55-307",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
+        "lastVerified": "2026-12-15",
         "confidence": "medium",
         "sources": [],
         "notes": "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default."
@@ -1834,10 +1834,10 @@
       },
       "rentIncreaseDays": {
         "value": 30,
-        "statute": "765 ILCS 705",
+        "statute": "735 ILCS 5/9-207 (month-to-month termination; no statewide rent-increase statute)",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "low",
+        "lastVerified": "2026-12-15",
+        "confidence": "medium",
         "sources": [],
         "notes": "Statewide rent control is preempted. Chicago's Fair Notice Ordinance requires 60 days' notice for tenants of 6 months to 3 years and 120 days for tenants of more than 3 years."
       },
@@ -2916,7 +2916,7 @@
         "value": 30,
         "statute": "Mass. Gen. Laws ch. 186, § 12",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
+        "lastVerified": "2026-12-15",
         "confidence": "medium",
         "sources": [],
         "notes": "Notice must be at least 30 days or one full rental period, whichever is longer."
@@ -3190,7 +3190,7 @@
         "value": 30,
         "statute": "Minn. Stat. § 504B.147",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
+        "lastVerified": "2026-12-15",
         "confidence": "medium",
         "sources": [],
         "notes": "Minnesota generally requires one full rental period plus a day, and never less than the notice the lease requires of the tenant. Give notice before the start of the rental period preceding the increase."
@@ -4135,7 +4135,7 @@
         "value": 30,
         "statute": "N.J. Stat. § 2A:18-61.1",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
+        "lastVerified": "2026-12-22",
         "confidence": "medium",
         "sources": [],
         "notes": "Over 100 NJ municipalities have local rent control with their own caps and notice rules."
@@ -4196,7 +4196,7 @@
       "sources": [],
       "notes": "Not yet researched — needs 2-source verification."
     },
-    "lastVerified": "2026-12-15"
+    "lastVerified": "2026-12-22"
   },
   "NM": {
     "state": "NM",
@@ -4409,7 +4409,7 @@
         "value": 30,
         "statute": "N.Y. Real Prop. Law § 226-c",
         "statuteUrl": "https://www.nysenate.gov/legislation/laws/RPP/226-C",
-        "lastVerified": "2026-06-01",
+        "lastVerified": "2026-12-22",
         "confidence": "high",
         "sources": [
           "https://www.nysenate.gov/legislation/laws/RPP/226-C"
@@ -4472,7 +4472,7 @@
       "sources": [],
       "notes": "Not yet researched — needs 2-source verification."
     },
-    "lastVerified": "2026-12-15"
+    "lastVerified": "2026-12-22"
   },
   "NC": {
     "state": "NC",
@@ -4545,7 +4545,7 @@
         "value": 30,
         "statute": "N.C. Gen. Stat. § 42-14",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
+        "lastVerified": "2026-12-15",
         "confidence": "medium",
         "sources": [],
         "notes": "The statutory minimum for a month-to-month tenancy is 7 days; LandlordKit uses 30 days as a safe default."
@@ -5358,13 +5358,15 @@
         "notes": "Not yet researched — needs 2-source verification."
       },
       "rentIncreaseDays": {
-        "value": 30,
+        "value": 60,
         "statute": "R.I. Gen. Laws § 34-18-16.1",
-        "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "medium",
-        "sources": [],
-        "notes": "Rhode Island requires 30 days, or 60 days if the tenant is 62 or older."
+        "statuteUrl": "https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/34-18-16.1.htm",
+        "lastVerified": "2026-12-22",
+        "confidence": "high",
+        "sources": [
+          "https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/34-18-16.1.htm"
+        ],
+        "notes": "Since June 2024, Rhode Island requires 60 days' written notice of any rent increase, and 120 days for month-to-month tenants over 62 (assisted and independent living facilities excluded)."
       },
       "terminationDays": {
         "value": 30,
@@ -5424,7 +5426,7 @@
       "sources": [],
       "notes": "Not yet researched — needs 2-source verification."
     },
-    "lastVerified": "2026-12-15"
+    "lastVerified": "2026-12-22"
   },
   "SC": {
     "state": "SC",
@@ -5906,7 +5908,7 @@
         "value": 30,
         "statute": "No specific Texas statute (governed by the lease/rental period)",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
+        "lastVerified": "2026-12-15",
         "confidence": "medium",
         "sources": [],
         "notes": "Texas has no statute mandating advance notice of a rent increase; for month-to-month, give notice at least one rental period (commonly 30 days) ahead, or as the lease requires."
@@ -6043,7 +6045,7 @@
         "value": 30,
         "statute": "Utah Code § 78B-6-802",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
+        "lastVerified": "2026-12-15",
         "confidence": "medium",
         "sources": [],
         "notes": "The statutory minimum for a month-to-month tenancy is 15 days; LandlordKit uses 30 days as a safe default."
@@ -6314,8 +6316,8 @@
         "value": 30,
         "statute": "Va. Code § 55.1-1253",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
-        "confidence": "low",
+        "lastVerified": "2026-12-15",
+        "confidence": "medium",
         "sources": [],
         "notes": "For leases with a renewal or auto-renewal clause, landlords owning more than four units must give 60 days' written notice of a rent increase before the term ends (Va. Code § 55.1-1204)."
       },
@@ -6725,7 +6727,7 @@
         "value": 30,
         "statute": "Wis. Stat. § 704.19",
         "statuteUrl": null,
-        "lastVerified": "2026-06-01",
+        "lastVerified": "2026-12-15",
         "confidence": "medium",
         "sources": [],
         "notes": "The statutory minimum for a month-to-month tenancy is 28 days; LandlordKit uses 30 days as a safe default."

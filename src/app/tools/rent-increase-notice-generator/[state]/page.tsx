@@ -8,6 +8,7 @@ import { RentIncreaseNoticeTool } from "@/components/tools/RentIncreaseNoticeToo
 import { FaqList } from "@/components/Faq";
 import { Callout } from "@/components/ui/Callout";
 import { StatuteCitation } from "@/components/StatuteCitation";
+import { StateToolLinks } from "@/components/StateToolLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { softwareAppLd, faqLd, breadcrumbLd } from "@/lib/seo";
 import { getStateBySlug, getStateByCode } from "@/lib/states";
@@ -43,8 +44,10 @@ export async function generateMetadata({
     // WA/CO audit lesson). The tool stays usable with its confidence badge.
     title: low
       ? `Rent Increase Notice Generator — ${state.name}`
-      : `Rent Increase Notice — ${state.name} (${rule.baseNoticeDays}-Day Rule)`,
-    description: `How much notice must ${state.name} landlords give to raise rent? Generate a compliant ${state.name} rent increase letter (PDF) with the correct notice period. Free.`,
+      : `${state.name} Rent Increase Notice Requirements (${rule.baseNoticeDays} Days) + Free Letter`,
+    description: low
+      ? `How much notice must ${state.name} landlords give to raise rent? Generate a ${state.name} rent increase letter (PDF). Free.`
+      : `${state.name} landlords must give at least ${rule.baseNoticeDays} days' notice to raise rent (${rule.cite.statute}). Free notice generator with the earliest legal effective date. No signup.`,
     alternates: { canonical: `${BASE}/${slug}` },
     ...(low ? { robots: { index: false, follow: true } } : {}),
   };
@@ -97,7 +100,7 @@ export default async function Page({
 
       <header className="mt-4 mb-8 max-w-2xl">
         <h1 className="font-display text-4xl font-semibold tracking-tight text-ink">
-          Rent Increase Notice — {state.name}
+          {state.name} Rent Increase Notice Requirements
         </h1>
         <p className="mt-3 text-lg text-ink/70">
           {state.name} landlords must give at least{" "}
@@ -123,6 +126,23 @@ export default async function Page({
           <StatuteCitation cite={rule.cite} />
         </div>
       </Section>
+
+      <Section title={`${state.name} at a glance`}>
+        <div className="max-w-2xl overflow-x-auto">
+          <table className="w-full text-left text-sm text-ink/80">
+            <tbody className="divide-y divide-line">
+              <tr><th className="py-2 pr-4 font-medium text-ink">Minimum notice</th><td className="py-2">{rule.baseNoticeDays} days (month-to-month)</td></tr>
+              {(rule.tiers ?? []).map((t, i) => (
+                <tr key={i}><th className="py-2 pr-4 font-medium text-ink">{t.whenIncreasePctAtLeast != null ? `Increase of ${t.whenIncreasePctAtLeast}% or more` : `Tenancy of ${t.whenTenancyMonthsAtLeast}+ months`}</th><td className="py-2">{t.noticeDays} days</td></tr>
+              ))}
+              <tr><th className="py-2 pr-4 font-medium text-ink">Rent control</th><td className="py-2">{rule.rentControl === "statewide" ? "Statewide cap" : rule.rentControl === "local" ? "Some cities" : "None statewide"}</td></tr>
+              <tr><th className="py-2 pr-4 font-medium text-ink">Statute</th><td className="py-2">{rule.cite.statute}</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </Section>
+
+      <StateToolLinks code={state.code} slug={slug} name={state.name} exclude={BASE} />
 
       <Section title={`${state.name} rent increase FAQ`}>
         <FaqList faqs={faqs} />

@@ -8,6 +8,7 @@ import { LateFeeTool } from "@/components/tools/LateFeeTool";
 import { FaqList } from "@/components/Faq";
 import { Callout } from "@/components/ui/Callout";
 import { StatuteCitation } from "@/components/StatuteCitation";
+import { StateToolLinks } from "@/components/StateToolLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { softwareAppLd, faqLd, breadcrumbLd } from "@/lib/seo";
 import { getStateBySlug, getStateByCode } from "@/lib/states";
@@ -70,6 +71,8 @@ export default async function Page({ params }: { params: Promise<{ state: string
           <StatuteCitation cite={rule.cite} />
         </div>
       </Section>
+
+      <StateToolLinks code={state.code} slug={slug} name={state.name} exclude={BASE} />
 
       <Section title={`${state.name} late fee FAQ`}>
         <FaqList faqs={faqs} />
