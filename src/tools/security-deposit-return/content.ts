@@ -47,3 +47,29 @@ export const TOOL_META = {
   intro:
     "See your state's deposit return deadline, itemize your deductions, and generate a clean itemized statement to send with the refund. Returning late — or without itemization — can cost you double or triple the deposit. Free, no signup.",
 };
+
+/** Extra FAQs built only from verified data already in the repo. */
+export function buildExtraFaqs(
+  state: USState,
+  rule: DepositReturnRule,
+  ctx: { limitSummary?: string; interestRequired: boolean },
+): { q: string; a: string }[] {
+  const out: { q: string; a: string }[] = [];
+  if (ctx.limitSummary) {
+    out.push({
+      q: `How much can a landlord charge for a security deposit in ${state.name}?`,
+      a: ctx.limitSummary,
+    });
+  }
+  out.push({
+    q: `Do ${state.name} landlords have to pay interest on security deposits?`,
+    a: ctx.interestRequired
+      ? `Yes, ${state.name} has a deposit interest rule. Use the deposit interest calculator for the rate and when it must be paid.`
+      : `${state.name} has no statewide law requiring interest on security deposits, though some cities and some leases do.`,
+  });
+  out.push({
+    q: `When does the ${rule.deadlineDays}-day clock start in ${state.name}?`,
+    a: `Generally when the tenant moves out and returns possession. Some states start the clock from a later event, such as receiving the tenant's forwarding address; check the statute (${rule.cite.statute}) and the notes above for ${state.name}'s exact trigger.`,
+  });
+  return out;
+}

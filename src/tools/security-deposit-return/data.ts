@@ -22,19 +22,6 @@ export interface DepositReturnRule {
   cite: LegalProvenance;
 }
 
-const V = "2026-06-01";
-
-const rule = (
-  deadlineDays: number,
-  confidence: LegalProvenance["confidence"],
-  statute: string,
-  extra?: Partial<DepositReturnRule>,
-): DepositReturnRule => ({
-  deadlineDays,
-  itemization: true,
-  cite: { statute, lastVerified: V, confidence },
-  ...extra,
-});
 
 /** Re-verified 2026-12-15 against statute text (official site or quoted
  *  statutory language) plus at least one secondary source. */
@@ -55,7 +42,7 @@ export const DEPOSIT_RETURN: Record<string, DepositReturnRule> = {
   AK: ruleV(14, "high", "Alaska Stat. § 34.03.070", { penalty: "14 days applies when the tenant gave proper notice to end the tenancy; otherwise the landlord has 30 days." }),
   AZ: ruleV(14, "high", "Ariz. Rev. Stat. § 33-1321", { penalty: "The 14 days exclude weekends and legal holidays, and run after the tenant demands the deposit back. Up to 2x the wrongfully withheld amount." }),
   AR: ruleV(60, "medium", "Ark. Code § 18-16-305", { penalty: "Arkansas's deposit statutes don't apply to landlords who own 5 or fewer units unless a third party manages them. Up to 2x the amount wrongfully withheld." }),
-  CA: rule(21, "high", "Cal. Civ. Code § 1950.5", { penalty: "Up to 2x the deposit for bad-faith retention." }),
+  CA: ruleV(21, "high", "Cal. Civ. Code § 1950.5", { penalty: "Up to 2x the deposit for bad-faith retention. Under AB 2801 (2024), deductions for repairs or cleaning must be backed by dated photos; AB 414 (2025) lets landlord and tenant agree to an electronic refund and an emailed itemization." }),
   CO: ruleV(30, "medium", "Colo. Rev. Stat. § 38-12-103", { penalty: "The deadline is one month after move-out unless the lease sets a longer one (60 days maximum). Missing it forfeits the right to withhold anything; willful retention can cost treble damages." }),
   CT: ruleV(21, "high", "Conn. Gen. Stat. § 47a-21", { penalty: "Up to 2x the deposit. Deadline is 21 days after move-out or 15 days after receiving the forwarding address, whichever is later." }),
   DE: ruleV(20, "medium", "25 Del. C. § 5514"),
@@ -83,7 +70,7 @@ export const DEPOSIT_RETURN: Record<string, DepositReturnRule> = {
   NH: ruleV(30, "high", "N.H. Rev. Stat. § 540-A:7"),
   NJ: ruleV(30, "medium", "N.J. Stat. § 46:8-21.1", { penalty: "Double damages plus fees for wrongful withholding." }),
   NM: ruleV(30, "medium", "N.M. Stat. § 47-8-18"),
-  NY: rule(14, "high", "N.Y. Gen. Oblig. Law § 7-108", { penalty: "Loss of the right to retain any deposit if late." }),
+  NY: ruleV(14, "high", "N.Y. Gen. Oblig. Law § 7-108", { penalty: "Loss of the right to retain any deposit if late. The landlord must also offer the tenant an inspection before move-out." }),
   NC: ruleV(30, "high", "N.C. Gen. Stat. § 42-52", { penalty: "If the full claim can't be determined in 30 days, send an interim accounting by day 30 and a final accounting by day 60. Willful noncompliance voids the right to keep any of the deposit." }),
   ND: ruleV(30, "medium", "N.D. Cent. Code § 47-16-07.1"),
   OH: ruleV(30, "high", "Ohio Rev. Code § 5321.16", { penalty: "Up to 2x the wrongfully withheld amount plus fees." }),

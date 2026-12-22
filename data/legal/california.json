@@ -18,7 +18,7 @@
       "value": 21,
       "statute": "Cal. Civ. Code § 1950.5",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "high",
       "sources": []
     },
@@ -35,7 +35,7 @@
       "value": true,
       "statute": "Cal. Civ. Code § 1950.5",
       "statuteUrl": null,
-      "lastVerified": "2026-06-01",
+      "lastVerified": "2026-12-15",
       "confidence": "high",
       "sources": []
     },
@@ -137,5 +137,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-08-03"
+  "lastVerified": "2026-12-15"
 }
