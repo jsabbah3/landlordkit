@@ -43,12 +43,12 @@ Every legal figure must come from `src/tools/<topic>/data.ts` (or the generated 
 - **`/laws/<state>`:** every verified rule for that state on one page.
 
 ## Content assets already drafted (don't duplicate)
-- **X:** 10 posts in `gtm/x-posts-batch-1.md`. The account is live and Jake posts from `gtm/x-queue.md`. Batch 2 isn't drafted yet: same format, one verified state rule per post, linking to its state page.
+- **X:** 10 posts in `gtm/x-posts-batch-1.md`. The account is live and Muse posts. Batch 2 isn't drafted yet: same format, one verified state rule per post, linking to its state page.
 - **Reddit:** `gtm/reddit-sideproject.md` (r/SideProject) and `gtm/reddit-posts.md` (r/Landlord value posts and comment answers).
 - **Newsletters:** `growth/newsletter-targets.md` has targets and a send log. Six pitches are in Jake's Gmail drafts.
 - **Other:** `growth/forum-answer-bank.md`, `growth/email-sequences.md`, `growth/haro-playbook.md`, `gtm/articles/` (data studies), `gtm/product-hunt.md`.
 
 ## Process
-- X: Jake posts and replies himself. Muse drafts posts and suggested replies (with the thread URL) into `gtm/x-queue.md`, using only verified figures. Reddit and forum answers are drafts in `gtm/community-queue.md` for Jake to post (see `gtm/community-playbook.md`). Newsletter pitches stay in Jake's Gmail drafts; Jake sends those.
+- X: Muse posts and replies directly from the brand account, using only verified figures from data.ts. Log each post and reply in `gtm/x-queue.md`. Reddit and forum answers are drafts in `gtm/community-queue.md` for Jake to post (see `gtm/community-playbook.md`). Newsletter pitches stay in Jake's Gmail drafts; Jake sends those.
 - Tone: plain and specific, numbers over adjectives, always cite the statute.
 - A recurring task re-checks all legal data every June 1 and December 1 and pushes fixes. Before reusing a figure from an older draft, check `data.ts`.
