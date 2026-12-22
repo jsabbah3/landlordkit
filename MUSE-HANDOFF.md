@@ -1,6 +1,29 @@
 # LandlordKit: content handoff for Muse (2026-12-22)
 
-Full product and business context: `LANDLORDKIT-BRIEF.md`. This file covers what changed this month and the rules for writing content.
+Full product and business context: `LANDLORDKIT-BRIEF.md`. This file is everything Muse needs to run content and distribution.
+
+## Strategy (next 90 days)
+The main channel is answering landlords' legal questions where they already ask them, with the statute cited and a link to the exact state page. SEO compounds in the background. Newsletter placements and one data study build backlinks. X builds brand presence. Product Hunt and paid ads are skipped for now.
+
+**Target:** about 50 community visits a week by week 4 (GA4, `utm_medium=community`).
+
+## Who does what
+| Channel | Muse | Jake |
+|---|---|---|
+| **X** (brand account) | Posts and replies directly. Logs each one in `gtm/x-log.md` | Nothing |
+| **Reddit / BiggerPockets** | Finds threads and drafts 3–5 answers a day into `gtm/community-queue.md` | Checks each figure, posts under his own account (~10 min/day), moves entries to `gtm/community-log.md` |
+| **Newsletters** | Tracks `growth/newsletter-targets.md`. Drafts new pitches | Sends from Gmail (6 drafts already waiting) |
+| **Blog / guides / data studies** | Drafts | Reviews, then the code agent publishes |
+
+Muse never posts, comments or votes on Reddit or forums from any account. Those sites ban undisclosed automated posting, and the answers go out under Jake's name.
+
+## Daily
+- **X:** 1–2 posts, each built on one verified state rule and linking to its state page with `?utm_source=x&utm_medium=social`. Reply to landlord-law questions on X the same way: cite the figure, at most one link.
+- **Community queue:** 3–5 drafts following `gtm/community-playbook.md`. Each opens with "Not a landlord myself. I build free tools for landlords and spend a lot of time in the statutes." Never imply landlord experience.
+
+## Weekly (Fridays)
+- Report to Jake: GA4 sessions by `utm_medium` (community, social), the top 3 threads or posts by clicks, and any repeated questions with no page yet (content gaps).
+- If community visits are under the target, change the answer format or subreddit mix.
 
 ## Rule #1: only publish numbers from the data files
 Every legal figure must come from `src/tools/<topic>/data.ts` (or the generated `/data/legal/*.json`), with its statute. If the state's page shows low confidence, or the rule isn't in the data, don't state it. Link the state page instead. Laws change mid-year: New Mexico changed its late-fee cap in 2025, and we showed the old number for months.
@@ -43,12 +66,11 @@ Every legal figure must come from `src/tools/<topic>/data.ts` (or the generated 
 - **`/laws/<state>`:** every verified rule for that state on one page.
 
 ## Content assets already drafted (don't duplicate)
-- **X:** 10 posts in `gtm/x-posts-batch-1.md`. The account is live and Muse posts. Batch 2 isn't drafted yet: same format, one verified state rule per post, linking to its state page.
+- **X:** 10 posts in `gtm/x-posts-batch-1.md`. Batch 1 (10 posts) is in `gtm/x-posts-batch-1.md`. Muse writes and posts everything after that directly.
 - **Reddit:** `gtm/reddit-sideproject.md` (r/SideProject) and `gtm/reddit-posts.md` (r/Landlord value posts and comment answers).
 - **Newsletters:** `growth/newsletter-targets.md` has targets and a send log. Six pitches are in Jake's Gmail drafts.
 - **Other:** `growth/forum-answer-bank.md`, `growth/email-sequences.md`, `growth/haro-playbook.md`, `gtm/articles/` (data studies), `gtm/product-hunt.md`.
 
-## Process
-- X: Muse posts and replies directly from the brand account, using only verified figures from data.ts. Log each post and reply in `gtm/x-queue.md`. Reddit and forum answers are drafts in `gtm/community-queue.md` for Jake to post (see `gtm/community-playbook.md`). Newsletter pitches stay in Jake's Gmail drafts; Jake sends those.
+## Standing rules
 - Tone: plain and specific, numbers over adjectives, always cite the statute.
 - A recurring task re-checks all legal data every June 1 and December 1 and pushes fixes. Before reusing a figure from an older draft, check `data.ts`.
