@@ -113,7 +113,7 @@ export const DEPOSIT_INTEREST: Record<string, DepositInterestRule> = {
       statute: "Conn. Gen. Stat. § 47a-21",
       statuteUrl:
         "https://portal.ct.gov/dob/rental-security-deposits/rental-security-deposits/deposit-index-and-interest-rates",
-      lastVerified: "2026-07-02",
+      lastVerified: "2026-12-22",
       confidence: "high",
     },
   },
@@ -129,24 +129,24 @@ export const DEPOSIT_INTEREST: Record<string, DepositInterestRule> = {
     cite: {
       statute: "765 ILCS 715; Chicago RLTO § 5-12-080",
       statuteUrl: "https://idfpr.illinois.gov/news/2026/interest-rates-affecting-security-deposit-act.html",
-      lastVerified: "2026-07-02",
+      lastVerified: "2026-12-22",
       confidence: "high",
     },
   },
   MD: {
     required: "yes",
-    defaultRatePct: 1.5,
+    defaultRatePct: 3.47,
     rateBasis: "published-annually",
     minHoldingMonths: 6,
     payTiming: "At deposit return; simple interest accrues at monthly intervals.",
     summary:
-      "Deposits of $50 or more earn simple interest at the GREATER of 1.5% per year or the 1-year U.S. Treasury (Constant Maturity) yield set each January — with Treasury yields elevated, the actual current rate is well above the 1.5% floor. Accrues monthly, payable if held at least 6 months. Use the Maryland DHCD's official calculator for the exact amount.",
-    rateLabel: "Greater of 1.5% or the 1-yr Treasury yield (set each Jan)",
+      "Deposits of $50 or more earn simple interest at the GREATER of 1.5% per year or the 1-year U.S. Treasury yield on the first business day of each year: 3.47% for 2026 (4.17% for 2025). Accrues monthly, payable if held at least 6 months. Use the Maryland DHCD's official calculator for the exact amount.",
+    rateLabel: "3.47% for 2026 (greater of 1.5% or the 1-yr Treasury yield, set each Jan)",
     cite: {
       statute: "Md. Code, Real Property § 8-203",
       statuteUrl:
         "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-203",
-      lastVerified: "2026-07-02",
+      lastVerified: "2026-12-22",
       confidence: "high",
     },
   },

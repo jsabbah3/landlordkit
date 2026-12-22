@@ -9,7 +9,7 @@
 | [Maryland](https://getlandlordkit.com/tools/late-fee-calculator/maryland) | 5% of rent | None set | Md. Code, Real Prop. § 8-208(d)(3) |
 | [Minnesota](https://getlandlordkit.com/tools/late-fee-calculator/minnesota) | 8% of rent | None set | Minn. Stat. § 504B.177 |
 | [Nevada](https://getlandlordkit.com/tools/late-fee-calculator/nevada) | 5% of rent | 3 days | Nev. Rev. Stat. § 118A.210 |
-| [New Mexico](https://getlandlordkit.com/tools/late-fee-calculator/new-mexico) | 10% of rent | None set | N.M. Stat. § 47-8-15(D) |
+| [New Mexico](https://getlandlordkit.com/tools/late-fee-calculator/new-mexico) | 5% of rent | None set | N.M. Stat. § 47-8-15(D) |
 | [New York](https://getlandlordkit.com/tools/late-fee-calculator/new-york) | Lesser of $50 or 5% | 5 days | N.Y. Real Prop. Law § 238-a |
 | [North Carolina](https://getlandlordkit.com/tools/late-fee-calculator/north-carolina) | Greater of $15 or 5% | 5 days | N.C. Gen. Stat. § 42-46 |
 | [Tennessee](https://getlandlordkit.com/tools/late-fee-calculator/tennessee) | 10% of rent | 5 days | Tenn. Code § 66-28-201(d) |

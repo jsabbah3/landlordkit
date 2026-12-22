@@ -88,21 +88,25 @@
   },
   "lateFee": {
     "capSummary": {
-      "value": "Up to 10% of rent",
+      "value": "Up to 5% of rent",
       "statute": "N.M. Stat. § 47-8-15(D)",
-      "statuteUrl": null,
-      "lastVerified": "2026-06-12",
+      "statuteUrl": "https://www.nmlegis.gov/Sessions/25%20Regular/bills/senate/SB0267.HTML",
+      "lastVerified": "2026-12-22",
       "confidence": "high",
-      "sources": [],
-      "notes": "New Mexico caps late fees at 10% of the rent for the period."
+      "sources": [
+        "https://www.nmlegis.gov/Sessions/25%20Regular/bills/senate/SB0267.HTML"
+      ],
+      "notes": "New Mexico caps late fees at 5% of the rent for each rental period in default (lowered from 10% by SB 267, effective June 20, 2025). The landlord must give written notice of the fee by the end of the next rental period."
     },
     "graceDays": {
       "value": 0,
       "statute": "N.M. Stat. § 47-8-15(D)",
-      "statuteUrl": null,
-      "lastVerified": "2026-06-12",
+      "statuteUrl": "https://www.nmlegis.gov/Sessions/25%20Regular/bills/senate/SB0267.HTML",
+      "lastVerified": "2026-12-22",
       "confidence": "high",
-      "sources": []
+      "sources": [
+        "https://www.nmlegis.gov/Sessions/25%20Regular/bills/senate/SB0267.HTML"
+      ]
     }
   },
   "disclosures": {
@@ -132,5 +136,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-12-15"
+  "lastVerified": "2026-12-22"
 }

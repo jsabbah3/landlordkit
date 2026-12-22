@@ -5,7 +5,7 @@
 | [Minnesota](https://getlandlordkit.com/tools/security-deposit-interest-calculator/minnesota) | 1% | None | Minn. Stat. § 504B.178 |
 | [Connecticut](https://getlandlordkit.com/tools/security-deposit-interest-calculator/connecticut) | Published annually (~0.49%) | None | Conn. Gen. Stat. § 47a-21 |
 | [Illinois](https://getlandlordkit.com/tools/security-deposit-interest-calculator/illinois) | Published annually (~0.01%) | 6 months | 765 ILCS 715; Chicago RLTO § 5-12-080 |
-| [Maryland](https://getlandlordkit.com/tools/security-deposit-interest-calculator/maryland) | Greater of 1.5% or the 1-yr Treasury yield (set each Jan) | 6 months | Md. Code, Real Property § 8-203 |
+| [Maryland](https://getlandlordkit.com/tools/security-deposit-interest-calculator/maryland) | 3.47% for 2026 (greater of 1.5% or the 1-yr Treasury yield, set each Jan) | 6 months | Md. Code, Real Property § 8-203 |
 | [New Jersey](https://getlandlordkit.com/tools/security-deposit-interest-calculator/new-jersey) | Bank account rate | None | N.J. Stat. § 46:8-19 |
 | [New York](https://getlandlordkit.com/tools/security-deposit-interest-calculator/new-york) | Bank account rate | None | N.Y. Gen. Oblig. Law § 7-103 |
 | [Pennsylvania](https://getlandlordkit.com/tools/security-deposit-interest-calculator/pennsylvania) | Bank account rate | 24 months | 68 Pa. Stat. § 250.511b |

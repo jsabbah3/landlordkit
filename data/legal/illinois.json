@@ -41,7 +41,7 @@
       "value": true,
       "statute": "765 ILCS 715; Chicago RLTO § 5-12-080",
       "statuteUrl": "https://idfpr.illinois.gov/news/2026/interest-rates-affecting-security-deposit-act.html",
-      "lastVerified": "2026-07-02",
+      "lastVerified": "2026-12-22",
       "confidence": "high",
       "sources": [
         "https://idfpr.illinois.gov/news/2026/interest-rates-affecting-security-deposit-act.html"
@@ -51,7 +51,7 @@
       "value": "In buildings of 25+ units, deposits held six months or more earn interest at the rate the largest IL commercial bank pays on minimum passbook savings as of Dec 31 (IDFPR-published; the 2026 rate is 0.005%, 0.01% APY). CHICAGO IS DIFFERENT: the RLTO requires interest on most Chicago rentals regardless of building size, at the city's own annual rate (0.01% for 2026) with a required lease addendum — check chicago.gov for the current rate.",
       "statute": "765 ILCS 715; Chicago RLTO § 5-12-080",
       "statuteUrl": "https://idfpr.illinois.gov/news/2026/interest-rates-affecting-security-deposit-act.html",
-      "lastVerified": "2026-07-02",
+      "lastVerified": "2026-12-22",
       "confidence": "high",
       "sources": [
         "https://idfpr.illinois.gov/news/2026/interest-rates-affecting-security-deposit-act.html"
@@ -98,7 +98,7 @@
       "lastVerified": "2026-06-01",
       "confidence": "low",
       "sources": [],
-      "notes": "No statewide cap. Chicago's RLTO caps late fees at $10/month on the first $500 of rent plus 5% of any amount above $500."
+      "notes": "No statewide cap on late fees. Chicago's RLTO caps late fees at $10/month on the first $500 of rent plus 5% of any amount above $500. Separately, Illinois Public Act 104-0479 (effective July 1, 2026) bans many other tenant fees (e.g. application fees over $50, renewal fees, maintenance-request fees) for leases signed after that date, except owner-occupied buildings of 6 units or fewer."
     },
     "graceDays": {
       "value": 0,
@@ -136,5 +136,5 @@
     "sources": [],
     "notes": "Not yet researched — needs 2-source verification."
   },
-  "lastVerified": "2026-12-15"
+  "lastVerified": "2026-12-22"
 }

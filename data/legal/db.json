@@ -856,7 +856,7 @@
         "value": true,
         "statute": "Conn. Gen. Stat. § 47a-21",
         "statuteUrl": "https://portal.ct.gov/dob/rental-security-deposits/rental-security-deposits/deposit-index-and-interest-rates",
-        "lastVerified": "2026-07-02",
+        "lastVerified": "2026-12-22",
         "confidence": "high",
         "sources": [
           "https://portal.ct.gov/dob/rental-security-deposits/rental-security-deposits/deposit-index-and-interest-rates"
@@ -866,7 +866,7 @@
         "value": "Interest is paid at the deposit-index rate the CT Banking Commissioner sets each year. The 2026 deposit index is 0.49% — confirm the current year's rate before relying on it.",
         "statute": "Conn. Gen. Stat. § 47a-21",
         "statuteUrl": "https://portal.ct.gov/dob/rental-security-deposits/rental-security-deposits/deposit-index-and-interest-rates",
-        "lastVerified": "2026-07-02",
+        "lastVerified": "2026-12-22",
         "confidence": "high",
         "sources": [
           "https://portal.ct.gov/dob/rental-security-deposits/rental-security-deposits/deposit-index-and-interest-rates"
@@ -948,7 +948,7 @@
       "sources": [],
       "notes": "Not yet researched — needs 2-source verification."
     },
-    "lastVerified": "2026-12-15"
+    "lastVerified": "2026-12-22"
   },
   "DE": {
     "state": "DE",
@@ -1805,7 +1805,7 @@
         "value": true,
         "statute": "765 ILCS 715; Chicago RLTO § 5-12-080",
         "statuteUrl": "https://idfpr.illinois.gov/news/2026/interest-rates-affecting-security-deposit-act.html",
-        "lastVerified": "2026-07-02",
+        "lastVerified": "2026-12-22",
         "confidence": "high",
         "sources": [
           "https://idfpr.illinois.gov/news/2026/interest-rates-affecting-security-deposit-act.html"
@@ -1815,7 +1815,7 @@
         "value": "In buildings of 25+ units, deposits held six months or more earn interest at the rate the largest IL commercial bank pays on minimum passbook savings as of Dec 31 (IDFPR-published; the 2026 rate is 0.005%, 0.01% APY). CHICAGO IS DIFFERENT: the RLTO requires interest on most Chicago rentals regardless of building size, at the city's own annual rate (0.01% for 2026) with a required lease addendum — check chicago.gov for the current rate.",
         "statute": "765 ILCS 715; Chicago RLTO § 5-12-080",
         "statuteUrl": "https://idfpr.illinois.gov/news/2026/interest-rates-affecting-security-deposit-act.html",
-        "lastVerified": "2026-07-02",
+        "lastVerified": "2026-12-22",
         "confidence": "high",
         "sources": [
           "https://idfpr.illinois.gov/news/2026/interest-rates-affecting-security-deposit-act.html"
@@ -1862,7 +1862,7 @@
         "lastVerified": "2026-06-01",
         "confidence": "low",
         "sources": [],
-        "notes": "No statewide cap. Chicago's RLTO caps late fees at $10/month on the first $500 of rent plus 5% of any amount above $500."
+        "notes": "No statewide cap on late fees. Chicago's RLTO caps late fees at $10/month on the first $500 of rent plus 5% of any amount above $500. Separately, Illinois Public Act 104-0479 (effective July 1, 2026) bans many other tenant fees (e.g. application fees over $50, renewal fees, maintenance-request fees) for leases signed after that date, except owner-occupied buildings of 6 units or fewer."
       },
       "graceDays": {
         "value": 0,
@@ -1900,7 +1900,7 @@
       "sources": [],
       "notes": "Not yet researched — needs 2-source verification."
     },
-    "lastVerified": "2026-12-15"
+    "lastVerified": "2026-12-22"
   },
   "IN": {
     "state": "IN",
@@ -2745,17 +2745,17 @@
         "value": true,
         "statute": "Md. Code, Real Property § 8-203",
         "statuteUrl": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-203",
-        "lastVerified": "2026-07-02",
+        "lastVerified": "2026-12-22",
         "confidence": "high",
         "sources": [
           "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-203"
         ]
       },
       "interestSummary": {
-        "value": "Deposits of $50 or more earn simple interest at the GREATER of 1.5% per year or the 1-year U.S. Treasury (Constant Maturity) yield set each January — with Treasury yields elevated, the actual current rate is well above the 1.5% floor. Accrues monthly, payable if held at least 6 months. Use the Maryland DHCD's official calculator for the exact amount.",
+        "value": "Deposits of $50 or more earn simple interest at the GREATER of 1.5% per year or the 1-year U.S. Treasury yield on the first business day of each year: 3.47% for 2026 (4.17% for 2025). Accrues monthly, payable if held at least 6 months. Use the Maryland DHCD's official calculator for the exact amount.",
         "statute": "Md. Code, Real Property § 8-203",
         "statuteUrl": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-203",
-        "lastVerified": "2026-07-02",
+        "lastVerified": "2026-12-22",
         "confidence": "high",
         "sources": [
           "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-203"
@@ -2839,7 +2839,7 @@
       "sources": [],
       "notes": "Not yet researched — needs 2-source verification."
     },
-    "lastVerified": "2026-12-15"
+    "lastVerified": "2026-12-22"
   },
   "MA": {
     "state": "MA",
@@ -4288,21 +4288,25 @@
     },
     "lateFee": {
       "capSummary": {
-        "value": "Up to 10% of rent",
+        "value": "Up to 5% of rent",
         "statute": "N.M. Stat. § 47-8-15(D)",
-        "statuteUrl": null,
-        "lastVerified": "2026-06-12",
+        "statuteUrl": "https://www.nmlegis.gov/Sessions/25%20Regular/bills/senate/SB0267.HTML",
+        "lastVerified": "2026-12-22",
         "confidence": "high",
-        "sources": [],
-        "notes": "New Mexico caps late fees at 10% of the rent for the period."
+        "sources": [
+          "https://www.nmlegis.gov/Sessions/25%20Regular/bills/senate/SB0267.HTML"
+        ],
+        "notes": "New Mexico caps late fees at 5% of the rent for each rental period in default (lowered from 10% by SB 267, effective June 20, 2025). The landlord must give written notice of the fee by the end of the next rental period."
       },
       "graceDays": {
         "value": 0,
         "statute": "N.M. Stat. § 47-8-15(D)",
-        "statuteUrl": null,
-        "lastVerified": "2026-06-12",
+        "statuteUrl": "https://www.nmlegis.gov/Sessions/25%20Regular/bills/senate/SB0267.HTML",
+        "lastVerified": "2026-12-22",
         "confidence": "high",
-        "sources": []
+        "sources": [
+          "https://www.nmlegis.gov/Sessions/25%20Regular/bills/senate/SB0267.HTML"
+        ]
       }
     },
     "disclosures": {
@@ -4332,7 +4336,7 @@
       "sources": [],
       "notes": "Not yet researched — needs 2-source verification."
     },
-    "lastVerified": "2026-12-15"
+    "lastVerified": "2026-12-22"
   },
   "NY": {
     "state": "NY",

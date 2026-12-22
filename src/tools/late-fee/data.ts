@@ -96,7 +96,7 @@ export const LATE_FEE: Record<string, LateFeeRule> = {
   HI: { graceDays: 0, capType: "percent", capPercent: 8, notes: "Hawaii caps late fees at 8% of the rent due; no statutory grace period.", cite: { statute: "Haw. Rev. Stat. § 521-21(f)", lastVerified: "2026-06-12", confidence: "high" } },
   ID: reasonable("Idaho Code § 6-303", "low"),
   IL: reasonable("765 ILCS 705", "low", {
-    notes: "No statewide cap. Chicago's RLTO caps late fees at $10/month on the first $500 of rent plus 5% of any amount above $500.",
+    notes: "No statewide cap on late fees. Chicago's RLTO caps late fees at $10/month on the first $500 of rent plus 5% of any amount above $500. Separately, Illinois Public Act 104-0479 (effective July 1, 2026) bans many other tenant fees (e.g. application fees over $50, renewal fees, maintenance-request fees) for leases signed after that date, except owner-occupied buildings of 6 units or fewer.",
   }),
   IN: reasonable("Ind. Code § 32-31", "low"),
   IA: {
@@ -144,7 +144,7 @@ export const LATE_FEE: Record<string, LateFeeRule> = {
     graceDays: 5,
     notes: "New Jersey requires a 5-business-day grace period for senior and lower-income tenants; no fixed percentage cap.",
   }),
-  NM: { graceDays: 0, capType: "percent", capPercent: 10, notes: "New Mexico caps late fees at 10% of the rent for the period.", cite: { statute: "N.M. Stat. § 47-8-15(D)", lastVerified: "2026-06-12", confidence: "high" } },
+  NM: { graceDays: 0, capType: "percent", capPercent: 5, notes: "New Mexico caps late fees at 5% of the rent for each rental period in default (lowered from 10% by SB 267, effective June 20, 2025). The landlord must give written notice of the fee by the end of the next rental period.", cite: { statute: "N.M. Stat. § 47-8-15(D)", statuteUrl: "https://www.nmlegis.gov/Sessions/25%20Regular/bills/senate/SB0267.HTML", lastVerified: "2026-12-22", confidence: "high" } },
   NY: {
     graceDays: 5,
     capType: "percent_or_flat",

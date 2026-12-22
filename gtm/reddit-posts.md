@@ -151,7 +151,7 @@ listed under deposit interest, it doesn't require interest — say that.
 - Maryland: 5% of rent, no grace set
 - Minnesota: 8% of rent, no grace set
 - Nevada: 5% of rent, 3-day grace
-- New Mexico: 10% of rent, no grace set
+- New Mexico: 5% of rent (cut from 10% in June 2025), no grace set
 - New York: lesser of $50 or 5%, 5-day grace
 - North Carolina: greater of $15 or 5%, 5-day grace
 - Tennessee: 10% of rent, 5-day grace
@@ -162,7 +162,7 @@ listed under deposit interest, it doesn't require interest — say that.
 - Ohio: 5% after 6 months
 - Florida: 5%
 - Minnesota: 1%
-- Maryland: ~1.5% published yearly, after 6 months
+- Maryland: 3.47% for 2026 (greater of 1.5% or the 1-yr Treasury yield), after 6 months
 - District of Columbia: ~1.5% published yearly
 - Connecticut: ~0.49% published yearly
 - North Dakota: ~0.5% published yearly, after 9 months
