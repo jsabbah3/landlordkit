@@ -14,6 +14,8 @@ const display = Source_Serif_4({
   subsets: ["latin"],
   weight: ["600", "700"],
   display: "swap",
+  // Headings only; body text (the LCP element on most pages) uses Geist.
+  preload: false,
 });
 
 export const metadata: Metadata = {
