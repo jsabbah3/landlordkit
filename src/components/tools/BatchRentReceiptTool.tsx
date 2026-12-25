@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { usd, longDate, todayISO } from "@/lib/format";
 import { track } from "@/lib/analytics";
-import { loadProfile } from "@/lib/profile";
+import { loadStore } from "@/lib/profile";
 import { useProStatus } from "@/lib/useProStatus";
 import type { Block } from "@/lib/pdf/pdfDoc";
 import { Card, CardBody } from "@/components/ui/Card";
@@ -66,22 +66,15 @@ export function BatchRentReceiptTool() {
   // One row per unit/tenant.
   const [rows, setRows] = useState<UnitRow[]>([emptyRow(), emptyRow()]);
 
-  // Prefill the shared landlord + the first row from the saved profile.
+  // Prefill the shared landlord + one row per saved property.
   useEffect(() => {
-    const p = loadProfile();
+    const store = loadStore();
     /* eslint-disable react-hooks/set-state-in-effect -- one-time profile prefill */
-    if (p.landlordName) setLandlord(p.landlordName);
-    if (p.tenantName || p.propertyAddress || p.monthlyRent) {
-      setRows((prev) => {
-        const next = [...prev];
-        next[0] = {
-          tenant: p.tenantName ?? "",
-          property: p.propertyAddress ?? "",
-          amount: p.monthlyRent ?? "",
-        };
-        return next;
-      });
-    }
+    if (store.landlordName) setLandlord(store.landlordName);
+    const saved = store.properties
+      .filter((p) => p.tenantName || p.propertyAddress || p.monthlyRent)
+      .map((p) => ({ tenant: p.tenantName ?? "", property: p.propertyAddress ?? "", amount: p.monthlyRent ?? "" }));
+    if (saved.length) setRows(saved.length === 1 ? [saved[0], emptyRow()] : saved);
     /* eslint-enable react-hooks/set-state-in-effect */
   }, []);
 

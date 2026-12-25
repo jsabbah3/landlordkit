@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/Button";
 import { GoProButton } from "@/components/pro/GoProButton";
 import { SignInForm } from "@/components/account/SignInForm";
 import { ManageBillingButton } from "@/components/account/ManageBillingButton";
+import { SavedProperties } from "@/components/account/SavedProperties";
 import { getProStatus } from "@/lib/pro";
 import { isStripeConfigured, proEnabledClient } from "@/lib/env";
 import { longDate } from "@/lib/format";
@@ -33,7 +34,7 @@ export default async function AccountPage() {
         Your account
       </h1>
 
-      <div className="mt-6 max-w-md">
+      <div className="mt-6 max-w-md space-y-6">
         {!accountsLive ? (
           <Card>
             <CardBody>
@@ -110,6 +111,7 @@ export default async function AccountPage() {
             </CardBody>
           </Card>
         )}
+        <SavedProperties isPro={status.isPro} />
       </div>
     </Container>
   );

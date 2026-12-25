@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/Button";
 import { LegalDisclaimer } from "@/components/LegalDisclaimer";
 import { UpgradeNudge } from "@/components/UpgradeNudge";
 import { SaveDetailsButton } from "@/components/SaveDetailsButton";
+import { PropertyPicker } from "@/components/PropertyPicker";
 
 const METHODS = ["Cash", "Check", "Bank transfer", "Money order", "Online / app", "Credit card"];
 
@@ -75,6 +76,14 @@ export function RentReceiptTool() {
     <div className="grid gap-6 lg:grid-cols-[1fr_1fr]">
       <Card>
         <CardBody className="space-y-4">
+          <PropertyPicker
+            onSelect={(p, isNew) => {
+              if (p.landlordName) setLandlord(p.landlordName);
+              setTenant(p.tenantName ?? "");
+              setProperty(p.propertyAddress ?? "");
+              if (p.monthlyRent || isNew) setAmount(p.monthlyRent ?? "");
+            }}
+          />
           <div className="grid grid-cols-2 gap-3">
             <Field label="Amount received" htmlFor="amt"><Input id="amt" inputMode="decimal" value={amount} onChange={(e) => setAmount(e.target.value)} /></Field>
             <Field label="Payment date" htmlFor="paid"><Input id="paid" type="date" value={paidOn} onChange={(e) => setPaidOn(e.target.value)} /></Field>

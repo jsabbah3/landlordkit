@@ -25,7 +25,7 @@ const freeFeatures = [
 ];
 
 const proFeatures = [
-  "Saved landlord & property details (no re-typing)",
+  "Save every property you own and switch between them in any tool, synced across devices",
   "Batch generation — receipts for every unit in one PDF",
   "Watermark-free PDFs with your own branding",
   "Compliance calendar with deadline reminders + cloud-sync",

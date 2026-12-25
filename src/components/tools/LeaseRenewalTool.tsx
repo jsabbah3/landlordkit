@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/Button";
 import { LegalDisclaimer } from "@/components/LegalDisclaimer";
 import { UpgradeNudge } from "@/components/UpgradeNudge";
 import { SaveDetailsButton } from "@/components/SaveDetailsButton";
+import { PropertyPicker } from "@/components/PropertyPicker";
 import { TrackDeadlineButton } from "@/components/TrackDeadlineButton";
 
 export function LeaseRenewalTool() {
@@ -124,6 +125,14 @@ export function LeaseRenewalTool() {
     <div className="grid gap-6 lg:grid-cols-[1fr_1fr]">
       <Card>
         <CardBody className="space-y-4">
+          <PropertyPicker
+            onSelect={(p, isNew) => {
+              if (p.landlordName) setLandlord(p.landlordName);
+              setTenant(p.tenantName ?? "");
+              setProperty(p.propertyAddress ?? "");
+              if (p.monthlyRent || isNew) setCurrentRent(p.monthlyRent ?? "");
+            }}
+          />
           <div className="grid grid-cols-2 gap-3">
             <Field label="Current rent" htmlFor="cur"><Input id="cur" inputMode="decimal" value={currentRent} onChange={(e) => setCurrentRent(e.target.value)} /></Field>
             <Field label="New rent" htmlFor="new"><Input id="new" inputMode="decimal" value={newRent} onChange={(e) => setNewRent(e.target.value)} /></Field>

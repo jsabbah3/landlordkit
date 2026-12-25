@@ -98,7 +98,7 @@ export function LeaseUploadTool() {
   }
 
   function handleSave() {
-    const saved = saveProfile(fields);
+    const saved = saveProfile(fields, isPro);
     syncProfileToCloud(saved);
     setStatus("saved");
     track("lease_saved_to_profile", {});

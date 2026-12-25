@@ -8,6 +8,7 @@ import { getRentIncreaseRule, RENT_INCREASE } from "@/tools/rent-increase-notice
 import { loadProfile, mergeProfile, fetchCloudProfile } from "@/lib/profile";
 import { useProStatus } from "@/lib/useProStatus";
 import { SaveDetailsButton } from "@/components/SaveDetailsButton";
+import { PropertyPicker } from "@/components/PropertyPicker";
 import {
   computeRequiredNotice,
   earliestEffectiveDate,
@@ -163,6 +164,15 @@ export function RentIncreaseNoticeTool({
     <div className="grid gap-6 lg:grid-cols-[1fr_1.05fr]">
       <Card>
         <CardBody className="space-y-4">
+          <PropertyPicker
+            onSelect={(p, isNew) => {
+              if (p.landlordName) setLandlord(p.landlordName);
+              setTenant(p.tenantName ?? "");
+              setProperty(p.propertyAddress ?? "");
+              if (p.monthlyRent || isNew) setCurrentRent(p.monthlyRent ?? "");
+              if (!lockedStateCode && p.state && getStateByCode(p.state)) setStateCode(p.state);
+            }}
+          />
           {!lockedStateCode && (
             <Field label="State" htmlFor="state">
               <Select id="state" value={stateCode} onChange={(e) => setStateCode(e.target.value)}>
