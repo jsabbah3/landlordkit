@@ -52,6 +52,7 @@ export async function POST(request: Request) {
     metadata: { supabase_user_id: user.id },
     subscription_data: { metadata: { supabase_user_id: user.id } },
     allow_promotion_codes: true,
+    payment_method_collection: "if_required",
     success_url: absoluteUrl("/account?checkout=success"),
     cancel_url: absoluteUrl("/pricing?checkout=cancelled"),
   });
