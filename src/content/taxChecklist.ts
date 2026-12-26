@@ -19,10 +19,10 @@ export const TAX_CHECKLIST_BLOCKS: Block[] = [
   { type: "paragraph", text: "[ ] Building basis depreciated over 27.5 years (residential)\n[ ] New appliances, flooring, roofs added this year — list each with date + cost\n[ ] Ask your preparer about bonus depreciation / Section 179 for qualifying items" },
 
   { type: "heading", text: "4. Records to put in the folder" },
-  { type: "paragraph", text: "[ ] Lease agreements signed or renewed this year\n[ ] Rent receipts / payment ledger export\n[ ] Security deposit statements (held, returned, or applied — with itemizations)\n[ ] Closing statements for any property bought, sold, or refinanced\n[ ] Contractor invoices over $600 (you may owe them a 1099-NEC)" },
+  { type: "paragraph", text: "[ ] Lease agreements signed or renewed this year\n[ ] Rent receipts / payment ledger export\n[ ] Security deposit statements (held, returned, or applied — with itemizations)\n[ ] Closing statements for any property bought, sold, or refinanced\n[ ] Contractor invoices, totaled per contractor ($2,000+ in 2026 may mean you owe them a 1099-NEC)" },
 
   { type: "heading", text: "5. January deadlines" },
-  { type: "paragraph", text: "[ ] Send 1099-NEC to contractors paid $600+ (due Jan 31)\n[ ] Pay Q4 estimated taxes if required (due ~Jan 15)\n[ ] Send tenants any required deposit-interest statements for the year" },
+  { type: "paragraph", text: "[ ] Send 1099-NEC to contractors paid $2,000+ in 2026 (due Feb 1, 2027, since Jan 31 is a Sunday)\n[ ] Pay Q4 estimated taxes if required (due ~Jan 15)\n[ ] Send tenants any required deposit-interest statements for the year" },
 
   { type: "rule" },
   { type: "paragraph", text: "Generate rent receipts, deposit-interest statements, and compliant notices free at getlandlordkit.com — each tool cites your state's statute." },

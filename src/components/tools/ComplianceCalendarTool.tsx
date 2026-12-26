@@ -164,7 +164,7 @@ export function ComplianceCalendarTool({ signedIn }: { signedIn: boolean }) {
           <label className="flex items-center gap-2 text-sm">
             <input type="checkbox" checked={profile.usesContractors}
               onChange={(e) => setProfile({ usesContractors: e.target.checked })} />
-            I pay contractors $600+/year
+            I pay contractors
           </label>
           <label className="flex items-center gap-2 text-sm">
             <input type="checkbox" checked={profile.builtPre1978}

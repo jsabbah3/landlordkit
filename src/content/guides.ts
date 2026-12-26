@@ -36,13 +36,13 @@ export const GUIDES: Guide[] = [
         h2: "The federal deadlines that apply to almost every landlord",
         paragraphs: [
           "Owning a rental creates a handful of recurring federal obligations. These are uniform across all 50 states (your state and city may add more — see the Compliance Calendar tool for a personalized list). General information, not tax advice.",
-          "The big three: report your rental income on Schedule E with your Form 1040 (due April 15); pay quarterly estimated taxes if you expect to owe $1,000+ (roughly April 15, June 15, September 15, and January 15); and, if you paid any unincorporated contractor $600 or more for work on the property, file a 1099-NEC and send the contractor a copy by January 31.",
+          "The big three: report your rental income on Schedule E with your Form 1040 (due April 15); pay quarterly estimated taxes if you expect to owe $1,000+ (roughly April 15, June 15, September 15, and January 15); and, if you paid any unincorporated contractor $2,000 or more in 2026 for work on the property, file a 1099-NEC and send the contractor a copy by January 31 (February 1 in 2027, because January 31 is a Sunday).",
         ],
       },
       {
         h2: "Don't get caught by the January 31 contractor deadline",
         paragraphs: [
-          "The 1099-NEC trips up the most landlords. If you paid a handyman, plumber, or landscaper $600+ over the year (and they're not a corporation), you owe them and the IRS a 1099-NEC by January 31 — a tight window right after year-end. The fix: collect a W-9 from every contractor before you pay them, so you have the information ready in January.",
+          "The 1099-NEC trips up the most landlords. If you paid a handyman, plumber, or landscaper $2,000 or more during 2026 (and they're not a corporation), you owe them and the IRS a 1099-NEC by January 31 — a tight window right after year-end. The threshold used to be $600; the IRS raised it to $2,000 for tax years beginning after 2025, and it may adjust for inflation from 2027. The fix: collect a W-9 from every contractor before you pay them, so you have the information ready in January.",
         ],
       },
       {

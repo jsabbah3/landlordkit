@@ -120,7 +120,7 @@ hrs old gets the most visibility).
 ---
 
 ### 11. "When are landlord taxes / 1099s due?"
-> The big ones: 1099-NEC to any contractor you paid $600+ by Jan 31; quarterly
+> The big ones: 1099-NEC to any contractor you paid $2,000+ in 2026 (was $600) by Jan 31 (Feb 1 in 2027); quarterly
 > estimated taxes (~Apr 15, Jun 15, Sep 15, Jan 15); Schedule E with your return.
 > If you're an LLC, your state has its own annual/biennial filing on top. I made
 > a free tool that builds your exact list by state + entity and exports to your
